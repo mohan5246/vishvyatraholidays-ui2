@@ -5,32 +5,68 @@ import Enquiry from '../components/Enquiry.astro';
 import Icon from '../components/Icon.astro';
 import { site } from '../data/site';
 import { pic } from '../data/media';
-import { counts } from '../data/catalog';
 
-const specialties = ['MICE', 'Trade fairs', 'Destination weddings', 'Tailor-made tours', 'Domestic tours', 'International tours', 'Family tours', 'Pilgrimage tours', 'Adventure tours', 'Cruise packages', 'Visa services', 'Transport', 'Industrial visits', 'Educational tours', 'Day excursions', 'Birthday parties', 'Honeymoons', 'Friends’ get-togethers', 'Association meets'];
+// About copy supplied by the client (December 2026).
+const story = [
+  { y: '2011', t: 'The journey begins', l: 'A passion for exploring destinations and creating meaningful travel experiences.' },
+  { y: '2019', t: 'Officially registered', l: 'What started as a passion for travel becomes a professional travel company.' },
+  { y: '2020', t: 'Business operations begin', l: 'VishvYatra Holidays starts planning trips for its first travellers.' },
+  { y: '2021', t: 'Head office opens', l: 'Our head office is inaugurated on M.G. Road, Muthialpet, Puducherry.' },
+];
+
+const why = [
+  { t: `${site.experience} years of experience`, l: 'Extensive knowledge and expertise in the tourism industry.' },
+  { t: `${site.travellers} happy travellers and families`, l: 'Building relationships through memorable travel experiences.' },
+  { t: 'Personalised travel planning', l: 'Customised itineraries designed around your requirements.' },
+  { t: 'Complete travel solutions', l: 'From planning and bookings to assistance throughout your journey.' },
+  { t: 'Domestic and international expertise', l: 'Carefully planned travel experiences across destinations.' },
+  { t: 'Professional support', l: 'A dedicated team committed to customer satisfaction.' },
+  { t: 'Trust and transparency', l: 'Clear communication, reliable services and customer-focused solutions.' },
+];
+
+// Linked where UI 2.0 has a page for the service.
+const offer: { s: string; href?: string }[] = [
+  { s: 'Domestic Holiday Packages', href: '/domestic-tours/' },
+  { s: 'International Holiday Packages', href: '/international-tours/' },
+  { s: 'Family Vacations & Honeymoon Packages', href: '/family-tours/' },
+  { s: 'Luxury Holidays & Customised Tours', href: '/luxury-tours/' },
+  { s: 'Senior Citizen Tours' },
+  { s: 'Pilgrimage & Temple Tours' },
+  { s: 'Group Tours & Special Interest Tours' },
+  { s: 'Corporate Travel & MICE', href: '/mice/' },
+  { s: 'Flight, Train & Bus Ticketing', href: '/air-ticketing/' },
+  { s: 'Hotel Reservations & Homestays', href: '/hotel-booking/' },
+  { s: 'Cruise Holidays', href: '/cruise-packages/' },
+  { s: 'Passport & Visa Assistance', href: '/visa-services/' },
+  { s: 'MEA Attestation Services' },
+  { s: 'Travel Insurance', href: '/travel-insurance/' },
+  { s: 'Private Transfers & Sightseeing', href: '/transport/' },
+  { s: 'Water Sports & Special Travel Experiences' },
+];
 ---
-<Base title={`About Us | ${site.name}, Puducherry`} description={`${site.name} is a travel company registered in Puducherry on 9 February 2020: holidays, MICE, visas, flights, hotels and transport.`} current="profile">
+<Base title={`About Us | ${site.name}, Puducherry`} description={`${site.name} is a Puducherry travel company with ${site.experience} years of experience and ${site.travellers} happy travellers: holidays, group tours, MICE, visas, flights, hotels and cruises.`} current="profile">
   <PageHero
     title="About VishvYatra Holidays"
-    kicker="Who we are"
-    lede="A Puducherry travel company that plans holidays, group trips, events and the paperwork around them, for families, schools and companies across Tamil Nadu, Puducherry and Kerala."
+    kicker="Travel the world with us"
+    lede="Every journey deserves thoughtful planning, personalised attention and memorable experiences. We take care of every travel detail with professionalism and commitment."
     crumbs={[{ label: 'Home', href: '/' }]}
     crumbLabel="About Us"
     image={pic('about-us', 'tours-1')}
     alt="Travellers on a VishvYatra tour"
-    band="SINCE 2020"
+    band="SINCE 2011"
     code="PNY"
     city="Puducherry"
-    facts={[{ k: 'Registered', v: '9 Feb 2020' }, { k: 'Itineraries', v: `${counts.total}+` }, { k: 'Experience', v: `${site.experience} years` }]}
+    facts={[{ k: 'Since', v: '2011' }, { k: 'Travellers', v: site.travellers }, { k: 'Experience', v: `${site.experience} years` }]}
   />
 
-  <section class="section" aria-labelledby="story-title">
+  <section class="section" aria-labelledby="about-title">
     <div class="wrap svc-intro">
       <div class="prose">
-        <h2 class="h2" id="story-title">One team for the whole trip</h2>
-        <p class="lead">VishvYatra Holidays was registered in Puducherry on 9 February 2020, with its office on M.G. Road, Muthialpet, opposite the Peter England showroom.</p>
-        <p>Our founders came from years in the travel trade. The company was built on a simple idea: one team should be able to handle everything a trip needs, from the visa and the flight to the hotel, the coach and the person who answers the phone at midnight.</p>
-        <p>Today we plan domestic and international holidays, MICE and corporate events, destination weddings, school and college tours, pilgrimages, and the visas, tickets, hotels and transport that go with them. A young team works round the clock so that a question on tour gets an answer while you are still on tour.</p>
+        <h2 class="h2" id="about-title">Your trusted travel partner</h2>
+        <p class="lead">Based in Pondicherry, VishvYatra Holidays is a customer-focused travel company dedicated to making travel simple, seamless and enjoyable.</p>
+        <p>With {site.experience} years of trusted experience in tourism, we specialise in customised travel for individuals, couples, families, senior citizens, corporate clients and groups.</p>
+        <p>From discovering beautiful destinations to exploring new cultures, luxury holidays and meaningful family vacations, we take care of every travel detail. With {site.travellers} happy travellers and families, we keep building lasting relationships through trust, transparency, personalised service and dependable travel solutions.</p>
+        <p>Whether it is a domestic holiday, an international getaway, a honeymoon, a pilgrimage, a group tour or corporate travel, we are committed to making every journey special.</p>
       </div>
       <figure class="feature-photo" style="margin:0">
         {pic('about-us', 'values') && <img src={pic('about-us', 'values')!.src} width={pic('about-us', 'values')!.w} height={pic('about-us', 'values')!.h} alt="The VishvYatra values: trust, transparency and customer commitment" loading="lazy" />}
@@ -38,14 +74,26 @@ const specialties = ['MICE', 'Trade fairs', 'Destination weddings', 'Tailor-made
     </div>
   </section>
 
-  <section class="section mist" aria-labelledby="mv-title">
+  <section class="section mist" aria-labelledby="story-title">
+    <div class="wrap stack" style="gap:32px">
+      <div class="prose">
+        <h2 class="h2" id="story-title">Our story</h2>
+        <p>Over the years we have grown through customer trust, industry experience, strong travel partnerships and a commitment to service excellence. Today we move forward with one objective: making every traveller’s journey comfortable, memorable and hassle-free.</p>
+      </div>
+      <ol class="years">
+        {story.map((s) => <li><span class="y">{s.y}</span><span class="t">{s.t}</span><span class="l">{s.l}</span></li>)}
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="mv-title">
     <div class="wrap stack" style="gap:32px">
       <h2 class="h2" id="mv-title">What we work towards</h2>
       <div class="mv">
         <article class="mission">
           <p class="kicker">Our mission</p>
           <p class="mv-statement">To make travel simple, memorable and hassle-free.</p>
-          <p>We deliver professional travel solutions, from customised holidays, visa assistance and passport services to hotel bookings, cruises and tourism experiences, with trust, transparency and customer satisfaction.</p>
+          <p>We deliver professional travel solutions, including customised holidays, visa assistance, passport services, hotel bookings, cruises and tourism experiences, with trust, transparency and customer satisfaction.</p>
         </article>
         <article class="vision">
           <p class="kicker">Our vision</p>
@@ -56,11 +104,44 @@ const specialties = ['MICE', 'Trade fairs', 'Destination weddings', 'Tailor-made
     </div>
   </section>
 
+  <section class="section mist" aria-labelledby="why-title">
+    <div class="wrap stack" style="gap:24px">
+      <h2 class="h2" id="why-title">Why choose VishvYatra Holidays?</h2>
+      <ul class="offer-list">
+        {why.map((w) => (
+          <li>
+            <span class="tick" aria-hidden="true"><Icon name="check" size={16} stroke="#fff" width={2.6} /></span>
+            <span><span class="t">{w.t}</span><span class="l">{w.l}</span></span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
   <section class="section" aria-labelledby="spec-title">
     <div class="wrap stack" style="gap:24px">
-      <h2 class="h2" id="spec-title">What we are trusted with</h2>
-      <ul class="tags-plain on-white">{specialties.map((s) => <li>{s}</li>)}</ul>
+      <h2 class="h2" id="spec-title">Our services</h2>
+      <p style="margin:-8px 0 0;font-size:18px">Comprehensive travel solutions under one roof.</p>
+      <ul class="tags-plain">{offer.map((o) => <li>{o.href ? <a href={o.href}>{o.s}</a> : o.s}</li>)}</ul>
       <p><a class="btn-link" href="/services/">See every service <Icon name="arrow" size={16} width={2.2} /></a></p>
+    </div>
+  </section>
+
+  <section class="section mist" aria-labelledby="lead-title">
+    <div class="wrap letter">
+      <div class="letter-paper">
+        <p class="kicker" id="lead-title">Leadership</p>
+        <p class="sign" style="margin:8px 0 20px"><strong>Manohar Mani</strong>Founder &amp; CEO, VishvYatra Holidays</p>
+        <p>Driven by a passion for travel and entrepreneurship, Manohar Mani established VishvYatra Holidays with a vision to deliver reliable, professional and personalised travel services.</p>
+        <p>With an MBA in Tourism from Pondicherry University and extensive industry experience, he leads the organisation with a focus on customer relationships, service excellence, innovation and sustainable business growth.</p>
+        <p style="margin:0">Having explored 45+ countries, his travel experiences and industry knowledge contribute to the company’s destination expertise and its commitment to quality travel.</p>
+      </div>
+      <div class="commit">
+        <h2 class="h2">Our commitment</h2>
+        <p>Our relationship with customers goes beyond bookings and reservations. We are there for our travellers at every stage of their journey, from the first enquiry and careful planning to their safe return home.</p>
+        <p>Your happiness, comfort and confidence are what inspire us to do better every day.</p>
+        <p class="sign-off">VishvYatra Holidays: travel the world with us.</p>
+      </div>
     </div>
   </section>
 

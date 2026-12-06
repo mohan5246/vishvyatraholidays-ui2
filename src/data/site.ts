@@ -5,8 +5,9 @@ export const site = {
   name: 'VishvYatra Holidays',
   tagline: 'Travel the world with us',
   url: 'https://vishvyatraholidays.com',
-  founded: '2020-02-09',
+  founded: '2019', // registered 2019, operations from 2020 (client, Dec 2026)
   experience: '16+', // years, confirmed by the client (Dec 2026)
+  travellers: '2000+', // happy travellers and families (client, Dec 2026)
   phone: { display: '+91 98400 90644', tel: '+919840090644' },
   landline: { display: '0413-2255233', tel: '04132255233' },
   email: 'crs@vishvyatraholidays.com', // public contact address
