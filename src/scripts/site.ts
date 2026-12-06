@@ -181,7 +181,11 @@ function initForm() {
         body: JSON.stringify(data),
       });
       const json = await res.json().catch(() => ({}));
-      if (!res.ok || String(json.success) !== 'true') throw new Error('send failed');
+      if (!res.ok || String(json.success) !== 'true') {
+        // FormSubmit explains failures in json.message (e.g. "This form needs Activation…"); keep it visible in DevTools.
+        console.warn('Enquiry not sent:', res.status, json.message ?? json);
+        throw new Error('send failed');
+      }
       form.reset();
       status.classList.add('ok');
       status.textContent = `Thank you, ${data.Name}. We’ve got your enquiry and will call you back soon.`;
