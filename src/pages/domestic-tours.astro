@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { INDIA, listing, toursOf, summary, topPlaces, placeName, counts } from '../data/catalog';
+import { photo } from '../data/media';
+const regions = INDIA.map((slug) => {
+  const list = toursOf(slug);
+  return { slug, name: placeName(slug), list, sum: summary(list), top: topPlaces(list, 5, ['India']), banner: listing(slug)?.banner };
+});
+---
+<Base title={`Domestic Tour Packages | India Holidays | ${site.name}`} description={`${counts.domestic} India tour packages from Puducherry and Chennai: Kerala, Kashmir, Himachal, Rajasthan, the North East, Goa and more, with day-by-day itineraries. Price on request.`} current="domestic">
+  <PageHero
+    title="Domestic tours"
+    kicker="India"
+    lede={`${counts.domestic} itineraries across South, North, East and West India: hill stations, backwaters, temples, deserts and the Himalaya.`}
+    crumbs={[{ label: 'Home', href: '/' }]}
+    image={photo('trip-temple-group')}
+    alt="A VishvYatra group at a temple"
+    band="INDIA"
+    code="DEL"
+    city="All of India"
+    facts={[{ k: 'Itineraries', v: String(counts.domestic) }, { k: 'Regions', v: '4' }]}
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href="#south-india-tour-packages">Browse by region <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href="#enquire" data-need="Domestic Tours" data-topic="A custom India trip">Plan a custom trip</a>
+    </Fragment>
+  </PageHero>
+  {regions.map((r, i) => (
+    <section class={`section${i % 2 ? ' mist' : ''}`} id={r.slug} aria-labelledby={`h-${r.slug}`}>
+      <div class="wrap region-block">
+        <div class="region-head">
+          <div class="stack" style="gap:8px"><h2 id={`h-${r.slug}`}>{r.name}</h2><p class="lede" style="max-width:640px">{r.sum.count} itineraries{r.sum.days ? `, ${r.sum.days}` : ''}. {r.top.join(' · ')}</p></div>
+          <a class="btn-link" href={`/${r.slug}/`}>All {r.name} tours <Icon name="arrow" size={16} width={2.2} /></a>
+        </div>
+        <ul class="tgrid">{r.list.slice(0, 6).map((t) => <li><TourCard tour={t} band={r.name} /></li>)}</ul>
+      </div>
+    </section>
+  ))}
+  <Enquiry title="Plan your India holiday" need="Domestic Tours" topic="Domestic tours" />
+</Base>

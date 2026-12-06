@@ -1,0 +1,79 @@
+---
+// The enquiry section: FormSubmit form (emails ceo@) + contact details.
+// Used on every page; `need` preselects a service and `topic` prefills the message.
+import Icon from './Icon.astro';
+import Globe from './Globe.astro';
+import { site } from '../data/site';
+
+export const NEEDS = ['International Tours', 'Domestic Tours', 'Visa Services', 'Passport Issue / Renewal', 'Flight Booking', 'Hotel Booking', 'Cabs / Vehicle Rentals', 'MICE / Events', 'Others'];
+
+interface Props {
+  title?: string;
+  kicker?: string;
+  need?: string;
+  topic?: string;
+  intro?: string;
+}
+const { title = 'What are you looking for today?', kicker = 'Enquiry now', need = NEEDS[0], topic, intro } = Astro.props;
+const picked = NEEDS.includes(need) ? need : 'Others';
+const pageLabel = topic ? `${topic} (${Astro.url.pathname})` : Astro.url.pathname;
+---
+<section class="section enquire" id="enquire" aria-labelledby="enquire-title">
+  <Globe class="enquire-globe" stroke="#8FD3DC" />
+  <div class="wrap stack" style="gap:48px;position:relative">
+    <div class="stack" style="gap:14px">
+      <p class="kicker">{kicker}</p>
+      <h2 class="h2" id="enquire-title" style="max-width:760px">{title}</h2>
+      {intro && <p class="lede" style="color:#C9D4EA;max-width:620px">{intro}</p>}
+    </div>
+    <div class="enq-cols">
+      <form class="enq-form" data-enquiry action={`https://formsubmit.co/${site.enquiryInbox}`} method="POST" novalidate>
+        <input type="hidden" name="_subject" value="New enquiry from vishvyatraholidays.com" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value={`${site.url}/thank-you/`} />
+        <input type="hidden" name="Page" value={pageLabel} />
+        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <fieldset>
+          <legend>I need help with</legend>
+          <div class="chip-row">
+            {NEEDS.map((n) => (
+              <label class="chip"><input type="radio" name="Service" value={n} checked={n === picked} /><span>{n}</span></label>
+            ))}
+          </div>
+        </fieldset>
+        <div class="fields">
+          <div class="field"><label for="f-name">Name</label><input id="f-name" name="Name" type="text" autocomplete="name" placeholder="Full name" required /></div>
+          <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91" required /></div>
+          <div class="field full"><label for="f-email">Email <span style="font-weight:400;color:#4A5878">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
+          <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="Message" placeholder="Where, when, how many travelling: whatever you know so far">{topic ? `I'm interested in: ${topic}\n` : ''}</textarea></div>
+        </div>
+        <button type="submit" class="btn-go lg">Get a Quote <Icon name="arrow" size={18} width={2.2} /></button>
+        <p class="form-status" role="status" aria-live="polite" data-status></p>
+        <p class="form-note">We reply by phone or WhatsApp, usually the same day. Your details are used only to answer this enquiry. <a href="/privacy-policy/">Privacy</a></p>
+      </form>
+
+      <aside class="enq-aside" aria-label="Contact details">
+        <div class="block">
+          <p class="kicker">Corporate office</p>
+          <p class="addr">{site.office.lines[0]},<br />{site.office.lines[1]}<br /><span class="muted">{site.office.landmark}</span></p>
+        </div>
+        <div class="block" style="gap:12px">
+          <p class="kicker">Call or write</p>
+          <a class="tel big" href={`tel:${site.phone.tel}`}>{site.phone.display}</a>
+          <a class="tel" href={`tel:${site.landline.tel}`} style="font-size:18px;font-weight:600">{site.landline.display}</a>
+          <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
+          <a class="wa-btn" href={site.whatsapp}><Icon name="chat" size={18} />Chat on WhatsApp</a>
+        </div>
+        <div class="block">
+          <p class="kicker">Branches</p>
+          <ul class="branches">
+            {site.branches.map((b) => (
+              <li><a href={b.href}><p class="c">{b.city}</p><p class="a">{b.address}</p></a></li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>

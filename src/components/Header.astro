@@ -1,0 +1,92 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/logo.png';
+import Icon from './Icon.astro';
+import { site, nav } from '../data/site';
+
+interface Props { current?: string }
+const { current = 'home' } = Astro.props;
+
+// Top-level items. Items with `mega` open the shared mega menu; without JS they link to their page.
+const items = [
+  { id: 'home', label: 'Home', href: '/' },
+  { id: 'profile', label: 'Profile', href: '/about-us/', mega: true },
+  { id: 'services', label: 'Services', href: '/services/', mega: true },
+  { id: 'domestic', label: 'Domestic Tours', href: '/domestic-tours/', mega: true },
+  { id: 'international', label: 'International Tours', href: '/international-tours/', mega: true },
+  { id: 'gallery', label: 'Gallery', href: '/gallery/' },
+  { id: 'contact', label: 'Contact', href: '/contact-us/', mega: true },
+];
+---
+<div class="util">
+  <div class="wrap">
+    <div class="util-group">
+      <a href={`tel:${site.phone.tel}`}><Icon name="phone" size={15} stroke="#F6B70E" />{site.phone.display}</a>
+      <a href={`tel:${site.landline.tel}`}>{site.landline.display}</a>
+      <a href={site.whatsapp}><Icon name="chat" size={15} stroke="#8FD3DC" />WhatsApp chat</a>
+    </div>
+    <div class="util-group">
+      <a href="/#customer-talks"><Icon name="star" size={14} fill="#F6B70E" />Customer Talks</a>
+      <span class="util-sep" aria-hidden="true"></span>
+      {site.social.map((s) => <a href={s.href} rel="noopener" target="_blank">{s.label}</a>)}
+    </div>
+  </div>
+</div>
+
+<header class="site-header" data-header>
+  <div class="bar">
+    <a class="brand" href="/" aria-label="VishvYatra Holidays, home">
+      <Image src={logo} alt="VishvYatra Holidays: Travel the world with us" width={182} height={58} densities={[1, 2]} loading="eager" fetchpriority="high" />
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      {items.map((it) => it.mega ? (
+        <a class="navlink" href={it.href} data-mega-open={it.id} aria-controls="mega" aria-expanded="false">
+          {it.label}<Icon name="chevron" size={12} width={2.5} />
+        </a>
+      ) : (
+        <a class="navlink" href={it.href} aria-current={current === it.id ? 'page' : undefined}>{it.label}</a>
+      ))}
+      <a class="btn-go" href="/#enquire">Enquiry Now <Icon name="arrow" size={16} width={2.2} /></a>
+      <button class="menu-toggle" type="button" data-menu-toggle aria-controls="mega" aria-expanded="false">
+        <Icon name="menu" size={20} /><span class="visually-hidden">Menu</span>
+      </button>
+    </nav>
+  </div>
+
+  <div class="mega" id="mega" data-mega>
+    <div class="mega-panel">
+      <div class="mega-cols">
+        <div class="mega-col" data-col="profile">
+          <h2>Profile</h2>
+          <div class="links">{nav.profile.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        </div>
+        <div class="mega-col two" data-col="services">
+          <h2>Services</h2>
+          <div class="links">{nav.services.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        </div>
+        <div class="mega-col" data-col="domestic">
+          <h2>Domestic · India</h2>
+          <div class="links">{nav.domestic.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        </div>
+        <div class="mega-col" data-col="international">
+          <h2>International</h2>
+          <div class="links">{nav.international.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        </div>
+        <div class="mega-col contact-col" data-col="contact">
+          <h2>Contact</h2>
+          <div class="links">{nav.contact.map((l) => <a href={l.href}>{l.label}</a>)}</div>
+        </div>
+      </div>
+      <div class="mega-cta">
+        <div class="stack" style="gap:12px">
+          <p class="kicker" style="color:#F6B70E">Not sure where to start?</p>
+          <p class="big">Tell us the trip. We’ll plan the rest.</p>
+        </div>
+        <div class="stack" style="gap:10px">
+          <a class="btn-go" href="/#enquire" data-mega-close>Plan my trip <Icon name="arrow" size={16} width={2.2} /></a>
+          <a class="call" href={`tel:${site.phone.tel}`}>or call {site.phone.display}</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

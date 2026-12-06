@@ -1,0 +1,130 @@
+---
+// A destination page: a country or India region (tour grid with a length filter), or a world region
+// (its countries as cards, then every tour). Old URLs (/thailand-tour-packages/, /asia-tour-packages/) kept.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { type Listing, toursOf, summary, topPlaces, placeName, trail, href, listings, INDIA } from '../data/catalog';
+import { places as placeInfo } from '../data/places';
+
+interface Props { listing: Listing }
+const { listing: l } = Astro.props;
+const name = placeName(l.slug);
+const list = toursOf(l.slug);
+const sum = summary(list);
+const top = topPlaces(list, 5, [name, 'India']);
+const domestic = INDIA.includes(l.slug);
+const need = domestic ? 'Domestic Tours' : 'International Tours';
+const info = placeInfo[l.slug];
+const countries = l.kind === 'region'
+  ? l.children.map((c) => ({ ...c, name: placeName(c.slug), n: toursOf(c.slug).length, code: placeInfo[c.slug]?.code })).filter((c) => listings[c.slug])
+  : [];
+const band = (d: number | null) => (!d ? 'any' : d <= 5 ? 'short' : d <= 9 ? 'week' : 'long');
+const bands = [
+  { id: 'all', label: 'All lengths' },
+  { id: 'short', label: 'Up to 5 days' },
+  { id: 'week', label: '6 to 9 days' },
+  { id: 'long', label: '10 days or more' },
+].filter((b) => b.id === 'all' || list.some((t) => band(t.days) === b.id));
+
+const lede = l.kind === 'region'
+  ? `${countries.length} destinations and ${sum.count} itineraries${sum.days ? `, from ${sum.days}` : ''}. Pick a country, or browse every ${name} tour below.`
+  : `${sum.count} ${sum.count === 1 ? 'itinerary' : 'itineraries'}${sum.days ? ` from ${sum.days}` : ''}${top.length ? `, taking in ${top.slice(0, 4).join(', ')}` : ''}. Every plan can be changed to suit your dates.`;
+const title = l.kind === 'region' ? `${name} Tour Packages` : `${name} Tour Packages`;
+const desc = `${name} tour packages from Puducherry and Chennai: ${sum.count} day-by-day itineraries${sum.days ? ` (${sum.days})` : ''}${top.length ? ` covering ${top.slice(0, 3).join(', ')}` : ''}. Price on request from ${site.name}.`;
+const ld = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: title,
+  itemListElement: list.slice(0, 50).map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: new URL(href(t.slug), site.url).href, name: t.title })),
+};
+---
+<Base title={`${title} | ${site.name}`} description={desc} current={domestic ? 'domestic' : 'international'}>
+  <PageHero
+    title={title}
+    kicker={domestic ? 'Domestic tours' : l.kind === 'region' ? 'International region' : 'International tours'}
+    lede={lede}
+    crumbs={trail(l.slug)}
+    crumbLabel={name}
+    image={l.banner}
+    alt={`${name} holiday`}
+    band={name.toUpperCase()}
+    code={info?.code ?? 'VYH'}
+    city={info?.city ?? name}
+    facts={[
+      { k: l.kind === 'region' ? 'Destinations' : 'Itineraries', v: String(l.kind === 'region' ? countries.length : sum.count) },
+      ...(l.kind === 'region' ? [{ k: 'Itineraries', v: String(sum.count) }] : []),
+      ...(sum.days ? [{ k: 'Length', v: sum.days }] : []),
+    ]}
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href="#tours">See the tours <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href="#enquire" data-need={need} data-topic={title}>Plan a custom trip</a>
+    </Fragment>
+  </PageHero>
+
+  {countries.length > 0 && (
+    <section class="section" aria-labelledby="dest-title">
+      <div class="wrap stack" style="gap:36px">
+        <div class="sec-head"><div><p class="kicker">{name}</p><h2 class="h2" id="dest-title">Choose a destination</h2></div></div>
+        <ul class="dgrid">
+          {countries.map((c) => (
+            <li>
+              <a class={`dcard${c.image ? '' : ' plain'}`} href={href(c.slug)}>
+                {c.image && <img src={c.image.src} width={c.image.w} height={c.image.h} alt="" loading="lazy" decoding="async" />}
+                {c.code && <span class="code">{c.code}</span>}
+                <span class="nm">{c.name}</span>
+                <span class="ct">{c.n} {c.n === 1 ? 'tour' : 'tours'}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class={`section${countries.length ? ' mist' : ''}`} id="tours" aria-labelledby="tours-title">
+    <div class="wrap stack" style="gap:32px">
+      <div class="sec-head">
+        <div><p class="kicker">Price on request</p><h2 class="h2" id="tours-title">{l.kind === 'region' ? `Every ${name} tour` : `${name} itineraries`}</h2></div>
+      </div>
+      {bands.length > 2 && (
+        <div class="tbar" data-filter>
+          <div class="chips-f" role="group" aria-label="Filter by length">
+            {bands.map((b, i) => <button type="button" data-band={b.id} aria-pressed={i === 0 ? 'true' : 'false'}>{b.label}</button>)}
+          </div>
+          <p class="count" aria-live="polite"><span data-count>{list.length}</span> tours</p>
+        </div>
+      )}
+      <ul class="tgrid">
+        {list.map((t) => <li data-band={band(t.days)}><TourCard tour={t} band={l.kind === 'region' ? undefined : name} /></li>)}
+      </ul>
+      {list.length === 0 && <p class="lede">New itineraries for {name} are being added. Tell us your dates and we will plan one for you.</p>}
+    </div>
+  </section>
+
+  <Enquiry title={`Plan your ${name} holiday`} need={need} topic={title} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>
+
+<script>
+  // Length filter on destination pages. Without script every tour is shown.
+  document.querySelectorAll<HTMLElement>('[data-filter]').forEach((bar) => {
+    const grid = bar.parentElement!.querySelector('.tgrid')!;
+    const count = bar.querySelector('[data-count]')!;
+    bar.addEventListener('click', (e) => {
+      const btn = (e.target as HTMLElement).closest('button');
+      if (!btn) return;
+      const pick = btn.dataset.band!;
+      bar.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+      let n = 0;
+      grid.querySelectorAll<HTMLElement>(':scope > li').forEach((li) => {
+        const show = pick === 'all' || li.dataset.band === pick;
+        li.hidden = !show;
+        if (show) n++;
+      });
+      count.textContent = String(n);
+    });
+  });
+</script>

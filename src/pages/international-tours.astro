@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { REGIONS, listing, listings, toursOf, placeName, counts } from '../data/catalog';
+import { places } from '../data/places';
+import { photo } from '../data/media';
+const regions = REGIONS.map((slug) => {
+  const l = listing(slug)!;
+  const kids = l.children.filter((c) => listings[c.slug]).map((c) => ({ ...c, name: placeName(c.slug), n: toursOf(c.slug).length, code: places[c.slug]?.code }));
+  return { slug, name: placeName(slug), kids, n: toursOf(slug).length };
+});
+const nDest = regions.reduce((a, r) => a + r.kids.length, 0);
+---
+<Base title={`International Tour Packages | ${site.name}`} description={`${counts.international} international tour packages from Chennai and Puducherry across ${nDest} destinations in Asia, Europe, the Middle East, Africa, the islands, the Pacific and the Americas. Price on request.`} current="international">
+  <PageHero
+    title="International tours"
+    kicker="The world"
+    lede={`${counts.international} itineraries across ${nDest} destinations, with flights, visas, insurance and forex arranged in the same plan.`}
+    crumbs={[{ label: 'Home', href: '/' }]}
+    image={photo('trip-group-castle')}
+    alt="A VishvYatra group in Europe"
+    band="WORLD"
+    code="CDG"
+    city="Paris and beyond"
+    facts={[{ k: 'Itineraries', v: String(counts.international) }, { k: 'Destinations', v: String(nDest) }, { k: 'Regions', v: String(regions.length) }]}
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href="#asia-tour-packages">Browse by region <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href="#enquire" data-need="International Tours" data-topic="A custom international trip">Plan a custom trip</a>
+    </Fragment>
+  </PageHero>
+  <section class="section" aria-label="Destinations by region">
+    <div class="wrap">
+      {regions.map((r) => (
+        <div class="region-block" id={r.slug}>
+          <div class="region-head">
+            <h2>{r.name}</h2>
+            <a class="btn-link" href={`/${r.slug}/`}>All {r.n} {r.name} tours <Icon name="arrow" size={16} width={2.2} /></a>
+          </div>
+          <ul class="dgrid">
+            {r.kids.map((c) => (
+              <li><a class={`dcard${c.image ? '' : ' plain'}`} href={`/${c.slug}/`}>
+                {c.image && <img src={c.image.src} width={c.image.w} height={c.image.h} alt="" loading="lazy" decoding="async" />}
+                {c.code && <span class="code">{c.code}</span>}
+                <span class="nm">{c.name}</span><span class="ct">{c.n} {c.n === 1 ? 'tour' : 'tours'}</span>
+              </a></li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+  </section>
+  <Enquiry title="Plan your trip abroad" need="International Tours" topic="International tours" />
+</Base>

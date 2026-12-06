@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import { site } from '../data/site';
+import raw from '../data/testimonials.json';
+const reviews = raw as { slug: string; name: string; quote: string }[];
+---
+<Base title={`Customer Reviews | ${site.name}`} description={`${reviews.length} reviews from VishvYatra Holidays travellers: families, couples, schools and companies who toured with us.`} current="profile">
+  <PageHero
+    title="What our travellers say"
+    kicker="Reviews"
+    lede={`${reviews.length} reviews left by customers after their trips, in their own words.`}
+    crumbs={[{ label: 'Home', href: '/' }]}
+    crumbLabel="Reviews"
+    code="VYH"
+    city="Back home"
+  />
+  <section class="section mist" aria-label="Reviews">
+    <div class="wrap">
+      <ul class="wall">
+        {reviews.map((r) => (
+          <li id={r.slug}>
+            <figure class="postcard">
+              <blockquote><p>“{r.quote}”</p></blockquote>
+              <figcaption><strong>{r.name}</strong></figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <Enquiry title="Plan the trip you will tell people about" topic="Reviews page" />
+</Base>

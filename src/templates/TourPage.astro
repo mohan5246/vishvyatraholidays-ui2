@@ -1,0 +1,131 @@
+---
+// One tour: hero pass, day-by-day itinerary as passport stamps, gallery, quote card, related tours, enquiry.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { type Tour, duration, listingOf, placeName, codeOf, isDomestic, trail, related, href } from '../data/catalog';
+import { places as placeInfo } from '../data/places';
+
+interface Props { tour: Tour }
+const { tour: t } = Astro.props;
+const home = listingOf(t.slug);
+const where = home ? placeName(home) : 'Holiday';
+const domestic = isDomestic(t.slug);
+const dur = duration(t);
+const stops = t.places.filter((p) => p.toLowerCase() !== where.toLowerCase() && p.toLowerCase() !== 'india').slice(0, 8);
+const more = related(t, 3);
+const pad = (n: number) => String(n).padStart(2, '0');
+const dayNo = (d: Tour['itinerary'][number], i: number) => d.day ?? i + 1;
+const firstText = t.intro[0] ?? t.itinerary[0]?.text[0] ?? '';
+const desc = `${t.title}: ${dur.toLowerCase()}${stops.length ? ` covering ${stops.slice(0, 4).join(', ')}` : ''}. Day-by-day itinerary from ${site.name}, Puducherry. Price on request; every plan can be tailored.`;
+const lede = t.intro[0] && t.intro[0].length < 260
+  ? t.intro[0]
+  : `${dur} in ${where}${stops.length ? `: ${stops.slice(0, 4).join(', ')}` : ''}. A day-by-day plan you can change to suit your dates and budget.`;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristTrip',
+  name: t.title,
+  description: firstText.slice(0, 300) || desc,
+  url: new URL(href(t.slug), site.url).href,
+  ...(t.hero ? { image: new URL(t.hero.src, site.url).href } : {}),
+  provider: { '@type': 'TravelAgency', name: site.name, url: site.url },
+  ...(stops.length ? { itinerary: { '@type': 'ItemList', itemListElement: stops.map((p, i) => ({ '@type': 'ListItem', position: i + 1, item: { '@type': 'Place', name: p } })) } } : {}),
+};
+const city = home ? placeInfo[home]?.city ?? where : where;
+---
+<Base title={`${t.title} | ${dur} | ${site.name}`} description={desc} current={domestic ? 'domestic' : 'international'}>
+  <PageHero
+    title={t.title}
+    kicker={`${where} · ${domestic ? 'Domestic' : 'International'} tour`}
+    lede={lede}
+    crumbs={trail(t.slug, true)}
+    image={t.hero ?? t.card}
+    alt={`${t.title}, ${where}`}
+    band={where.toUpperCase()}
+    code={codeOf(t.slug)}
+    city={city}
+    facts={[
+      { k: 'Duration', v: dur },
+      ...(stops.length > 1 ? [{ k: 'Stops', v: String(stops.length) }] : []),
+      { k: 'Price', v: 'On request' },
+    ]}
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href="#enquire" data-need={domestic ? 'Domestic Tours' : 'International Tours'} data-topic={t.title}>Get a Quote <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href={site.whatsapp}><Icon name="chat" size={18} />Ask on WhatsApp</a>
+    </Fragment>
+  </PageHero>
+
+  <section class="section" aria-label="Tour details">
+    <div class="wrap tour-layout">
+      <div class="tour-main">
+        {stops.length > 0 && (
+          <div>
+            <h2 class="h3">Places on this trip</h2>
+            <ul class="tags-plain">{stops.map((p) => <li>{p}</li>)}</ul>
+          </div>
+        )}
+        {t.intro.length > 1 && (
+          <div class="prose">{t.intro.slice(t.intro[0] === lede ? 1 : 0).map((p) => <p>{p}</p>)}</div>
+        )}
+        {t.itinerary.length > 0 && (
+          <div>
+            <h2 class="h3">Day by day</h2>
+            <ol class="itin">
+              {t.itinerary.map((d, i) => (
+                <li>
+                  <span class="day-stamp" aria-hidden="true"><span class="s1">DAY</span><span class="s2">{pad(dayNo(d, i))}</span></span>
+                  <div>
+                    <h3><span class="sr-only">Day {dayNo(d, i)}: </span>{d.title}</h3>
+                    {d.text.map((p) => <p>{p}</p>)}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        )}
+        {t.gallery.length > 0 && (
+          <div>
+            <h2 class="h3">From this trip</h2>
+            <ul class="tour-gallery">
+              {t.gallery.map((g, i) => <li><img src={g.src} width={g.w} height={g.h} alt={`${t.title}, photo ${i + 1}`} loading="lazy" decoding="async" /></li>)}
+            </ul>
+          </div>
+        )}
+        <ul class="notes" aria-label="Good to know">
+          <li>Itineraries are a starting point: dates, hotels and sightseeing can all be changed.</li>
+          <li>Prices depend on travel dates, hotel category and the number of travellers, so we quote for your trip.</li>
+          <li>{domestic ? 'Train or flight tickets, cabs and hotel upgrades can be added.' : 'Flights, visa, travel insurance and forex can be added to the same plan.'}</li>
+        </ul>
+      </div>
+      <aside class="tour-side" aria-label="Get a quote">
+        <div class="quote-card">
+          <p class="kicker">Price on request</p>
+          <p class="big">{dur}</p>
+          <p>Tell us your dates and how many are travelling. We send a clear quote, usually the same day.</p>
+          <a class="btn-go" href="#enquire" data-need={domestic ? 'Domestic Tours' : 'International Tours'} data-topic={t.title}>Get a Quote <Icon name="arrow" size={18} width={2.2} /></a>
+          <a class="wa-btn" href={site.whatsapp}><Icon name="chat" size={18} />Chat on WhatsApp</a>
+        </div>
+        <p class="side-note">Prefer to talk? Call <a href={`tel:${site.phone.tel}`}><strong>{site.phone.display}</strong></a>, Monday to Saturday.</p>
+      </aside>
+    </div>
+  </section>
+
+  {more.length > 0 && (
+    <section class="section mist" aria-labelledby="more-title">
+      <div class="wrap stack" style="gap:36px">
+        <div class="sec-head">
+          <div><p class="kicker">Similar trips</p><h2 class="h2" id="more-title">More from {where}</h2></div>
+          {home && <a class="btn-link" href={href(home)}>All {where} tours <Icon name="arrow" size={16} width={2.2} /></a>}
+        </div>
+        <ul class="tgrid">{more.map((x) => <li><TourCard tour={x} /></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  <Enquiry title={`Plan ${t.title}`} need={domestic ? 'Domestic Tours' : 'International Tours'} topic={t.title} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+</Base>

@@ -1,0 +1,1626 @@
+{
+ "about-us": [
+  {
+   "src": "/img/pages/about-us/tours-1.webp",
+   "w": 800,
+   "h": 511,
+   "name": "tours-1"
+  },
+  {
+   "src": "/img/pages/about-us/founder.webp",
+   "w": 400,
+   "h": 300,
+   "name": "founder"
+  },
+  {
+   "src": "/img/pages/about-us/chairmen.webp",
+   "w": 400,
+   "h": 300,
+   "name": "chairmen"
+  },
+  {
+   "src": "/img/pages/about-us/ceo.webp",
+   "w": 400,
+   "h": 300,
+   "name": "ceo"
+  },
+  {
+   "src": "/img/pages/about-us/values.webp",
+   "w": 619,
+   "h": 400,
+   "name": "values"
+  }
+ ],
+ "ceo-managing-director-message": [
+  {
+   "src": "/img/pages/ceo-managing-director-message/vishvya-ceo-image.webp",
+   "w": 360,
+   "h": 537,
+   "name": "vishvya-ceo-image"
+  }
+ ],
+ "mice": [
+  {
+   "src": "/img/pages/mice/mice-services.webp",
+   "w": 600,
+   "h": 400,
+   "name": "mice-services"
+  },
+  {
+   "src": "/img/pages/mice/meeting.webp",
+   "w": 600,
+   "h": 400,
+   "name": "meeting"
+  },
+  {
+   "src": "/img/pages/mice/incentives.webp",
+   "w": 600,
+   "h": 400,
+   "name": "incentives"
+  },
+  {
+   "src": "/img/pages/mice/conference.webp",
+   "w": 600,
+   "h": 400,
+   "name": "conference"
+  },
+  {
+   "src": "/img/pages/mice/mice-events.webp",
+   "w": 600,
+   "h": 400,
+   "name": "mice-events"
+  },
+  {
+   "src": "/img/pages/mice/exhibition.webp",
+   "w": 600,
+   "h": 400,
+   "name": "exhibition"
+  },
+  {
+   "src": "/img/pages/mice/dj-nights.webp",
+   "w": 600,
+   "h": 400,
+   "name": "dj-nights"
+  },
+  {
+   "src": "/img/pages/mice/live-music-stage.webp",
+   "w": 600,
+   "h": 400,
+   "name": "live-music-stage"
+  },
+  {
+   "src": "/img/pages/mice/award-meet.webp",
+   "w": 600,
+   "h": 400,
+   "name": "award-meet"
+  }
+ ],
+ "trade-fair": [
+  {
+   "src": "/img/pages/trade-fair/trade-fair-services.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trade-fair-services"
+  },
+  {
+   "src": "/img/pages/trade-fair/trade-fairs.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trade-fairs"
+  },
+  {
+   "src": "/img/pages/trade-fair/trade-fair-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trade-fair-2"
+  },
+  {
+   "src": "/img/pages/trade-fair/trade-fair.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trade-fair"
+  },
+  {
+   "src": "/img/pages/trade-fair/trade-fair-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trade-fair-1"
+  }
+ ],
+ "destination-wedding": [
+  {
+   "src": "/img/pages/destination-wedding/wedding.webp",
+   "w": 400,
+   "h": 300,
+   "name": "wedding"
+  },
+  {
+   "src": "/img/pages/destination-wedding/wedding.webp",
+   "w": 400,
+   "h": 300,
+   "name": "wedding"
+  },
+  {
+   "src": "/img/pages/destination-wedding/wedding-ceremony.webp",
+   "w": 600,
+   "h": 400,
+   "name": "wedding-ceremony"
+  },
+  {
+   "src": "/img/pages/destination-wedding/wedding-decoration.webp",
+   "w": 600,
+   "h": 400,
+   "name": "wedding-decoration"
+  },
+  {
+   "src": "/img/pages/destination-wedding/reception.webp",
+   "w": 600,
+   "h": 400,
+   "name": "reception"
+  },
+  {
+   "src": "/img/pages/destination-wedding/goa.webp",
+   "w": 600,
+   "h": 400,
+   "name": "goa"
+  },
+  {
+   "src": "/img/pages/destination-wedding/jaipur.webp",
+   "w": 600,
+   "h": 400,
+   "name": "jaipur"
+  },
+  {
+   "src": "/img/pages/destination-wedding/udaipur.webp",
+   "w": 600,
+   "h": 400,
+   "name": "udaipur"
+  },
+  {
+   "src": "/img/pages/destination-wedding/jodhpur.webp",
+   "w": 600,
+   "h": 400,
+   "name": "jodhpur"
+  },
+  {
+   "src": "/img/pages/destination-wedding/thailand.webp",
+   "w": 600,
+   "h": 400,
+   "name": "thailand"
+  },
+  {
+   "src": "/img/pages/destination-wedding/jimcorbett.webp",
+   "w": 600,
+   "h": 400,
+   "name": "jimcorbett"
+  }
+ ],
+ "transport": [
+  {
+   "src": "/img/pages/transport/volvo-coaches.webp",
+   "w": 600,
+   "h": 400,
+   "name": "volvo-coaches"
+  },
+  {
+   "src": "/img/pages/transport/volvo-coaches.webp",
+   "w": 600,
+   "h": 400,
+   "name": "volvo-coaches"
+  },
+  {
+   "src": "/img/pages/transport/bus.webp",
+   "w": 600,
+   "h": 400,
+   "name": "bus"
+  },
+  {
+   "src": "/img/pages/transport/minibuses.webp",
+   "w": 600,
+   "h": 400,
+   "name": "minibuses"
+  },
+  {
+   "src": "/img/pages/transport/tempotraveller.webp",
+   "w": 600,
+   "h": 400,
+   "name": "tempotraveller"
+  },
+  {
+   "src": "/img/pages/transport/buses.webp",
+   "w": 600,
+   "h": 400,
+   "name": "buses"
+  },
+  {
+   "src": "/img/pages/transport/car.webp",
+   "w": 600,
+   "h": 400,
+   "name": "car"
+  },
+  {
+   "src": "/img/pages/transport/volvo-coaches-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "volvo-coaches-2"
+  },
+  {
+   "src": "/img/pages/transport/small-volvo-bus.webp",
+   "w": 600,
+   "h": 400,
+   "name": "small-volvo-bus"
+  }
+ ],
+ "visa-services": [
+  {
+   "src": "/img/pages/visa-services/visa-services.webp",
+   "w": 600,
+   "h": 400,
+   "name": "visa-services"
+  },
+  {
+   "src": "/img/pages/visa-services/tourist-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "tourist-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/employment-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "employment-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/students-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "students-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/business-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "business-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/journalist-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "journalist-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/intern-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "intern-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/medical-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "medical-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/conference-visa.webp",
+   "w": 600,
+   "h": 450,
+   "name": "conference-visa"
+  },
+  {
+   "src": "/img/pages/visa-services/visa-services-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "visa-services-1"
+  },
+  {
+   "src": "/img/pages/visa-services/visa-services-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "visa-services-2"
+  },
+  {
+   "src": "/img/pages/visa-services/visa-services-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "visa-services-1"
+  },
+  {
+   "src": "/img/pages/visa-services/visa.webp",
+   "w": 600,
+   "h": 400,
+   "name": "visa"
+  }
+ ],
+ "air-ticketing": [
+  {
+   "src": "/img/pages/air-ticketing/airticketing.webp",
+   "w": 600,
+   "h": 400,
+   "name": "airticketing"
+  },
+  {
+   "src": "/img/pages/air-ticketing/air-tickets.webp",
+   "w": 400,
+   "h": 300,
+   "name": "air-tickets"
+  },
+  {
+   "src": "/img/pages/air-ticketing/air-tickets-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "air-tickets-2"
+  },
+  {
+   "src": "/img/pages/air-ticketing/air-ticket-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "air-ticket-1"
+  },
+  {
+   "src": "/img/pages/air-ticketing/air-ticket-3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "air-ticket-3"
+  },
+  {
+   "src": "/img/pages/air-ticketing/air-tickets-3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "air-tickets-3"
+  }
+ ],
+ "forex-trading-services": [
+  {
+   "src": "/img/pages/forex-trading-services/forex.webp",
+   "w": 600,
+   "h": 400,
+   "name": "forex"
+  },
+  {
+   "src": "/img/pages/forex-trading-services/exchanges.webp",
+   "w": 600,
+   "h": 400,
+   "name": "exchanges"
+  },
+  {
+   "src": "/img/pages/forex-trading-services/trading-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trading-1"
+  },
+  {
+   "src": "/img/pages/forex-trading-services/trading-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trading-2"
+  },
+  {
+   "src": "/img/pages/forex-trading-services/trading-3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "trading-3"
+  },
+  {
+   "src": "/img/pages/forex-trading-services/forex.webp",
+   "w": 600,
+   "h": 400,
+   "name": "forex"
+  }
+ ],
+ "eventz": [
+  {
+   "src": "/img/pages/eventz/destination-wedding.webp",
+   "w": 600,
+   "h": 400,
+   "name": "destination-wedding"
+  },
+  {
+   "src": "/img/pages/eventz/catering-services.webp",
+   "w": 600,
+   "h": 400,
+   "name": "catering-services"
+  },
+  {
+   "src": "/img/pages/eventz/product-launch.webp",
+   "w": 600,
+   "h": 400,
+   "name": "product-launch"
+  },
+  {
+   "src": "/img/pages/eventz/stage-backdrop.webp",
+   "w": 600,
+   "h": 400,
+   "name": "stage-backdrop"
+  },
+  {
+   "src": "/img/pages/eventz/wedding-decorations.webp",
+   "w": 600,
+   "h": 400,
+   "name": "wedding-decorations"
+  },
+  {
+   "src": "/img/pages/eventz/flower-decorations.webp",
+   "w": 600,
+   "h": 400,
+   "name": "flower-decorations"
+  },
+  {
+   "src": "/img/pages/eventz/photography.webp",
+   "w": 600,
+   "h": 400,
+   "name": "photography"
+  },
+  {
+   "src": "/img/pages/eventz/videography.webp",
+   "w": 600,
+   "h": 400,
+   "name": "videography"
+  },
+  {
+   "src": "/img/pages/eventz/drone-camera.webp",
+   "w": 600,
+   "h": 400,
+   "name": "drone-camera"
+  },
+  {
+   "src": "/img/pages/eventz/bridal-groom-makeup.webp",
+   "w": 600,
+   "h": 400,
+   "name": "bridal-groom-makeup"
+  },
+  {
+   "src": "/img/pages/eventz/return-gifts.webp",
+   "w": 600,
+   "h": 400,
+   "name": "return-gifts"
+  },
+  {
+   "src": "/img/pages/eventz/iyer-arrangements.webp",
+   "w": 600,
+   "h": 400,
+   "name": "iyer-arrangements"
+  },
+  {
+   "src": "/img/pages/eventz/melam-vathiyam.webp",
+   "w": 600,
+   "h": 400,
+   "name": "melam-vathiyam"
+  },
+  {
+   "src": "/img/pages/eventz/welcome-girls.webp",
+   "w": 600,
+   "h": 400,
+   "name": "welcome-girls"
+  },
+  {
+   "src": "/img/pages/eventz/theme-based-birthday.webp",
+   "w": 600,
+   "h": 400,
+   "name": "theme-based-birthday"
+  },
+  {
+   "src": "/img/pages/eventz/dj-sound-lights.webp",
+   "w": 600,
+   "h": 400,
+   "name": "dj-sound-lights"
+  },
+  {
+   "src": "/img/pages/eventz/venue-selection.webp",
+   "w": 600,
+   "h": 400,
+   "name": "venue-selection"
+  }
+ ],
+ "overseas-education": [
+  {
+   "src": "/img/pages/overseas-education/abroad.webp",
+   "w": 450,
+   "h": 336,
+   "name": "abroad"
+  },
+  {
+   "src": "/img/pages/overseas-education/vishvyatraholidays-study-veterinary.webp",
+   "w": 1280,
+   "h": 1280,
+   "name": "vishvyatraholidays-study-veterinary"
+  },
+  {
+   "src": "/img/pages/overseas-education/study-abroad-gallery-3.webp",
+   "w": 750,
+   "h": 900,
+   "name": "study-abroad-gallery-3"
+  },
+  {
+   "src": "/img/pages/overseas-education/vishvyatraholidays-naval-navigation-engineering.webp",
+   "w": 1280,
+   "h": 1280,
+   "name": "vishvyatraholidays-naval-navigation-engineering"
+  },
+  {
+   "src": "/img/pages/overseas-education/study-abroad-gallery-1.webp",
+   "w": 750,
+   "h": 900,
+   "name": "study-abroad-gallery-1"
+  },
+  {
+   "src": "/img/pages/overseas-education/vishvyatraholidays-study-mbbs-in-abroad.webp",
+   "w": 1280,
+   "h": 1280,
+   "name": "vishvyatraholidays-study-mbbs-in-abroad"
+  },
+  {
+   "src": "/img/pages/overseas-education/study-abroad-gallery-2.webp",
+   "w": 750,
+   "h": 900,
+   "name": "study-abroad-gallery-2"
+  },
+  {
+   "src": "/img/pages/overseas-education/vishvyatraholidays-study-abroad.webp",
+   "w": 1200,
+   "h": 1200,
+   "name": "vishvyatraholidays-study-abroad"
+  },
+  {
+   "src": "/img/pages/overseas-education/australia-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "australia-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/new-zealand-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "new-zealand-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/china-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "china-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/uae-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "uae-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/japan-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "japan-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/malaysia-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "malaysia-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/singapore-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "singapore-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/vietnam-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "vietnam-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/kazakhstan-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "kazakhstan-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/philippines-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "philippines-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/austria-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "austria-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/czech-republic-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "czech-republic-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/finland-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "finland-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/germany-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "germany-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/ireland-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "ireland-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/lithuania-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "lithuania-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/netherlands-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "netherlands-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/spain-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "spain-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/switzerland-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "switzerland-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/cyprus-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "cyprus-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/denmark-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "denmark-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/france-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "france-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/hungary-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "hungary-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/italy-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "italy-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/poland-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "poland-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/sweden-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "sweden-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/uk-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "uk-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/usa-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "usa-flag"
+  },
+  {
+   "src": "/img/pages/overseas-education/canada-flag.webp",
+   "w": 300,
+   "h": 150,
+   "name": "canada-flag"
+  }
+ ],
+ "security-service": [
+  {
+   "src": "/img/pages/security-service/security.webp",
+   "w": 400,
+   "h": 300,
+   "name": "security"
+  },
+  {
+   "src": "/img/pages/security-service/mission.webp",
+   "w": 300,
+   "h": 200,
+   "name": "mission"
+  },
+  {
+   "src": "/img/pages/security-service/security.webp",
+   "w": 400,
+   "h": 300,
+   "name": "security"
+  }
+ ],
+ "insurance-investments": [
+  {
+   "src": "/img/pages/insurance-investments/insurance.webp",
+   "w": 600,
+   "h": 400,
+   "name": "insurance"
+  },
+  {
+   "src": "/img/pages/insurance-investments/health-insure.webp",
+   "w": 600,
+   "h": 400,
+   "name": "health-insure"
+  },
+  {
+   "src": "/img/pages/insurance-investments/health.webp",
+   "w": 600,
+   "h": 400,
+   "name": "health"
+  },
+  {
+   "src": "/img/pages/insurance-investments/motor-insurance.webp",
+   "w": 600,
+   "h": 400,
+   "name": "motor-insurance"
+  },
+  {
+   "src": "/img/pages/insurance-investments/house-insuranc.webp",
+   "w": 600,
+   "h": 400,
+   "name": "house-insuranc"
+  },
+  {
+   "src": "/img/pages/insurance-investments/fire-insurance.webp",
+   "w": 600,
+   "h": 400,
+   "name": "fire-insurance"
+  },
+  {
+   "src": "/img/pages/insurance-investments/travel-insurance.webp",
+   "w": 600,
+   "h": 400,
+   "name": "travel-insurance"
+  },
+  {
+   "src": "/img/pages/insurance-investments/life-insurance.webp",
+   "w": 600,
+   "h": 400,
+   "name": "life-insurance"
+  }
+ ],
+ "packers-movers": [
+  {
+   "src": "/img/pages/packers-movers/packersmovers.webp",
+   "w": 600,
+   "h": 400,
+   "name": "packersmovers"
+  },
+  {
+   "src": "/img/pages/packers-movers/truck-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "truck-1"
+  },
+  {
+   "src": "/img/pages/packers-movers/truck-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "truck-2"
+  },
+  {
+   "src": "/img/pages/packers-movers/truck-3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "truck-3"
+  },
+  {
+   "src": "/img/pages/packers-movers/truck-4.webp",
+   "w": 600,
+   "h": 400,
+   "name": "truck-4"
+  },
+  {
+   "src": "/img/pages/packers-movers/truck-6.webp",
+   "w": 600,
+   "h": 400,
+   "name": "truck-6"
+  }
+ ],
+ "family-tours": [
+  {
+   "src": "/img/pages/family-tours/family-tours.webp",
+   "w": 400,
+   "h": 500,
+   "name": "family-tours"
+  },
+  {
+   "src": "/img/pages/family-tours/family-trips.webp",
+   "w": 1400,
+   "h": 510,
+   "name": "family-trips"
+  },
+  {
+   "src": "/img/pages/family-tours/tour.webp",
+   "w": 600,
+   "h": 400,
+   "name": "tour"
+  }
+ ],
+ "educational-tours": [
+  {
+   "src": "/img/pages/educational-tours/educational-tours.webp",
+   "w": 400,
+   "h": 500,
+   "name": "educational-tours"
+  },
+  {
+   "src": "/img/pages/educational-tours/edcational.webp",
+   "w": 1400,
+   "h": 510,
+   "name": "edcational"
+  },
+  {
+   "src": "/img/pages/educational-tours/educational-tours-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "educational-tours-1"
+  }
+ ],
+ "cruise-packages": [
+  {
+   "src": "/img/pages/cruise-packages/cruise.webp",
+   "w": 400,
+   "h": 500,
+   "name": "cruise"
+  },
+  {
+   "src": "/img/pages/cruise-packages/cruise-packages.webp",
+   "w": 1400,
+   "h": 510,
+   "name": "cruise-packages"
+  },
+  {
+   "src": "/img/pages/cruise-packages/cordelia-cruise.webp",
+   "w": 600,
+   "h": 400,
+   "name": "cordelia-cruise"
+  },
+  {
+   "src": "/img/pages/cruise-packages/sea.webp",
+   "w": 600,
+   "h": 400,
+   "name": "sea"
+  },
+  {
+   "src": "/img/pages/cruise-packages/lakshadweep.webp",
+   "w": 600,
+   "h": 400,
+   "name": "lakshadweep"
+  },
+  {
+   "src": "/img/pages/cruise-packages/srilanka.webp",
+   "w": 600,
+   "h": 400,
+   "name": "srilanka"
+  },
+  {
+   "src": "/img/pages/cruise-packages/goa.webp",
+   "w": 600,
+   "h": 400,
+   "name": "goa"
+  },
+  {
+   "src": "/img/pages/cruise-packages/diu-beach.webp",
+   "w": 600,
+   "h": 400,
+   "name": "diu-beach"
+  },
+  {
+   "src": "/img/pages/cruise-packages/mumbai.webp",
+   "w": 600,
+   "h": 400,
+   "name": "mumbai"
+  },
+  {
+   "src": "/img/pages/cruise-packages/chennai.webp",
+   "w": 600,
+   "h": 400,
+   "name": "chennai"
+  },
+  {
+   "src": "/img/pages/cruise-packages/cochin.webp",
+   "w": 600,
+   "h": 400,
+   "name": "cochin"
+  },
+  {
+   "src": "/img/pages/cruise-packages/interior-rooms.webp",
+   "w": 600,
+   "h": 400,
+   "name": "interior-rooms"
+  },
+  {
+   "src": "/img/pages/cruise-packages/ocean-view.webp",
+   "w": 600,
+   "h": 400,
+   "name": "ocean-view"
+  },
+  {
+   "src": "/img/pages/cruise-packages/suite.webp",
+   "w": 600,
+   "h": 400,
+   "name": "suite"
+  },
+  {
+   "src": "/img/pages/cruise-packages/balcony.webp",
+   "w": 600,
+   "h": 400,
+   "name": "balcony"
+  },
+  {
+   "src": "/img/pages/cruise-packages/chairman-suite.webp",
+   "w": 600,
+   "h": 400,
+   "name": "chairman-suite"
+  }
+ ],
+ "adventure-tours": [
+  {
+   "src": "/img/pages/adventure-tours/adventure.webp",
+   "w": 400,
+   "h": 500,
+   "name": "adventure"
+  },
+  {
+   "src": "/img/pages/adventure-tours/adventure-tours.webp",
+   "w": 1400,
+   "h": 510,
+   "name": "adventure-tours"
+  },
+  {
+   "src": "/img/pages/adventure-tours/adventures.webp",
+   "w": 600,
+   "h": 400,
+   "name": "adventures"
+  },
+  {
+   "src": "/img/pages/adventure-tours/marvelous-kerala-with-alleppey.webp",
+   "w": 600,
+   "h": 400,
+   "name": "marvelous-kerala-with-alleppey"
+  },
+  {
+   "src": "/img/pages/adventure-tours/exotic-tamil-nadu-travel-package.webp",
+   "w": 600,
+   "h": 400,
+   "name": "exotic-tamil-nadu-travel-package"
+  },
+  {
+   "src": "/img/pages/adventure-tours/wayanad.webp",
+   "w": 600,
+   "h": 400,
+   "name": "wayanad"
+  },
+  {
+   "src": "/img/pages/adventure-tours/udaipur-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "udaipur-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/andaman-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "andaman-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/rajasthan-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "rajasthan-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/sikkim-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "sikkim-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/kashmir-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "kashmir-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/kodaikanal-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "kodaikanal-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/ooty-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "ooty-honey-moon"
+  },
+  {
+   "src": "/img/pages/adventure-tours/goa-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "goa-honey-moon"
+  }
+ ],
+ "honey-moon-packages": [
+  {
+   "src": "/img/pages/honey-moon-packages/honeymoon.webp",
+   "w": 400,
+   "h": 500,
+   "name": "honeymoon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/honeymoon-1.webp",
+   "w": 1400,
+   "h": 510,
+   "name": "honeymoon-1"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/kerala-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "kerala-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/munnar-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "munnar-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/ooty-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "ooty-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/shimla-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "shimla-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/kashmir-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "kashmir-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/kodaikanal-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "kodaikanal-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/andaman-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "andaman-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/goa-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "goa-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/darjeeling-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "darjeeling-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/rajasthan-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "rajasthan-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/sikkim-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "sikkim-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/udaipur-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "udaipur-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/andaman-honey-moon-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "andaman-honey-moon-1"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/coorg-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "coorg-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/greece-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "greece-honey-moon"
+  },
+  {
+   "src": "/img/pages/honey-moon-packages/maldives-honey-moon.webp",
+   "w": 600,
+   "h": 400,
+   "name": "maldives-honey-moon"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "/img/pages/gallery/gallery-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-1"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-2"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-3"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-4.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-4"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-5.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-5"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-6.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-6"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-7.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-7"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-8.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-8"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-9.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-9"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-10.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-10"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-11.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-11"
+  },
+  {
+   "src": "/img/pages/gallery/gall1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall1"
+  },
+  {
+   "src": "/img/pages/gallery/gall2.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall2"
+  },
+  {
+   "src": "/img/pages/gallery/gall3.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall3"
+  },
+  {
+   "src": "/img/pages/gallery/gall1-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall1-1"
+  },
+  {
+   "src": "/img/pages/gallery/gall2-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall2-1"
+  },
+  {
+   "src": "/img/pages/gallery/gall3-1.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall3-1"
+  },
+  {
+   "src": "/img/pages/gallery/gall4.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall4"
+  },
+  {
+   "src": "/img/pages/gallery/gall5.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall5"
+  },
+  {
+   "src": "/img/pages/gallery/gall6.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall6"
+  },
+  {
+   "src": "/img/pages/gallery/gall7.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall7"
+  },
+  {
+   "src": "/img/pages/gallery/gall8.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall8"
+  },
+  {
+   "src": "/img/pages/gallery/gall9.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall9"
+  },
+  {
+   "src": "/img/pages/gallery/gall10.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall10"
+  },
+  {
+   "src": "/img/pages/gallery/gall11.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall11"
+  },
+  {
+   "src": "/img/pages/gallery/gall12.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall12"
+  },
+  {
+   "src": "/img/pages/gallery/gall13.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gall13"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-14.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-14"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-15.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-15"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-16.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-16"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-17.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-17"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-18.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-18"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-19.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-19"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-20.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-20"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-21.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-21"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-22.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-22"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-23.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-23"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-24.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-24"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-25.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-25"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-26.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-26"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-27.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-27"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-28.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-28"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-29.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-29"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-30.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-30"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-31.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-31"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-32.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-32"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-33.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-33"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-34.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-34"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-35.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-35"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-36.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-36"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-37.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-37"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-38.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-38"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-39.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-39"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-40.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-40"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-41.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-41"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-42.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-42"
+  },
+  {
+   "src": "/img/pages/gallery/gallery-43.webp",
+   "w": 600,
+   "h": 400,
+   "name": "gallery-43"
+  }
+ ],
+ "holidays": [
+  {
+   "src": "/img/pages/holidays/north-india-packages.webp",
+   "w": 290,
+   "h": 290,
+   "name": "north-india-packages"
+  },
+  {
+   "src": "/img/pages/holidays/south-india-packages.webp",
+   "w": 290,
+   "h": 290,
+   "name": "south-india-packages"
+  },
+  {
+   "src": "/img/pages/holidays/east-packages.webp",
+   "w": 290,
+   "h": 290,
+   "name": "east-packages"
+  },
+  {
+   "src": "/img/pages/holidays/west.webp",
+   "w": 290,
+   "h": 290,
+   "name": "west"
+  },
+  {
+   "src": "/img/pages/holidays/africa-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "africa-tour"
+  },
+  {
+   "src": "/img/pages/holidays/america-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "america-tour"
+  },
+  {
+   "src": "/img/pages/holidays/asia-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "asia-tour"
+  },
+  {
+   "src": "/img/pages/holidays/europe-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "europe-tour"
+  },
+  {
+   "src": "/img/pages/holidays/island-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "island-tour"
+  },
+  {
+   "src": "/img/pages/holidays/pacific-tour.webp",
+   "w": 290,
+   "h": 290,
+   "name": "pacific-tour"
+  },
+  {
+   "src": "/img/pages/holidays/middle-east.webp",
+   "w": 290,
+   "h": 290,
+   "name": "middle-east"
+  }
+ ],
+ "travel-services": [
+  {
+   "src": "/img/pages/travel-services/holidays.webp",
+   "w": 711,
+   "h": 88,
+   "name": "holidays"
+  },
+  {
+   "src": "/img/pages/travel-services/events.webp",
+   "w": 711,
+   "h": 88,
+   "name": "events"
+  },
+  {
+   "src": "/img/pages/travel-services/education-img.webp",
+   "w": 489,
+   "h": 92,
+   "name": "education-img"
+  },
+  {
+   "src": "/img/pages/travel-services/security.webp",
+   "w": 711,
+   "h": 88,
+   "name": "security"
+  },
+  {
+   "src": "/img/pages/travel-services/invest.webp",
+   "w": 711,
+   "h": 88,
+   "name": "invest"
+  }
+ ],
+ "luxury-tours": [],
+ "taylor-made-tours": []
+}

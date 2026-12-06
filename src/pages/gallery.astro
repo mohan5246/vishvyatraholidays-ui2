@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import { site } from '../data/site';
+import { pics, photo } from '../data/media';
+const all = pics('gallery');
+---
+<Base title={`Gallery | ${site.name}`} description="Photos from VishvYatra Holidays tours, groups and events." current="profile">
+  <PageHero
+    title="Gallery"
+    kicker="From our trips"
+    lede={`${all.length} photos of our travellers, groups and events, in India and abroad.`}
+    crumbs={[{ label: 'Home', href: '/' }]}
+    image={photo('trip-beach-group')}
+    alt="A VishvYatra group on a beach"
+    band="ON TOUR"
+    code="VYH"
+    city="Everywhere"
+  />
+  <section class="section" aria-label="Photos">
+    <div class="wrap">
+      <ul class="gwall">
+        {all.map((g, i) => <li><img src={g.src} width={g.w} height={g.h} alt={`VishvYatra Holidays travellers, photo ${i + 1}`} loading="lazy" decoding="async" /></li>)}
+      </ul>
+    </div>
+  </section>
+  <Enquiry title="Want to be in the next photo?" topic="Gallery" />
+</Base>

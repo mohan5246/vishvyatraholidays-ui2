@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import { site } from '../data/site';
+import { pic } from '../data/media';
+const portrait = pic('ceo-managing-director-message', 'vishvya-ceo-image');
+---
+<Base title={`Managing Director’s Message | ${site.name}`} description="A message from Manohar Mani, CEO & Managing Director of VishvYatra Holidays, on how the company plans holidays, events and tailor-made trips." current="profile">
+  <PageHero
+    title="A message from our Managing Director"
+    kicker="Manohar Mani · CEO & Managing Director"
+    lede="Why VishvYatra Holidays exists, and what you can expect when you travel with us."
+    crumbs={[{ label: 'Home', href: '/' }, { label: 'About Us', href: '/about-us/' }]}
+    crumbLabel="Managing Director’s Message"
+    code="PNY"
+    city="Puducherry"
+  />
+  <section class="section mist" aria-label="Letter">
+    <div class="wrap letter">
+      <article class="letter-paper">
+        <p>Dear traveller,</p>
+        <p>I am delighted to introduce you to VishvYatra Holidays. Since we began, we have kept changing with the way people travel, and with the varied interests of our loyal customers: holidays, adventure, pilgrimage and everything in between. Year by year we have grown in strength and in efficiency.</p>
+        <p>Our mission is to give you an incredible travel experience, in comfort, with passion and at a fair price. We handle MICE, trade fairs, destination weddings, domestic and international packages, pilgrimages, family and adventure tours, cruises, visas, transport, industrial visits, educational tours, day excursions and celebrations.</p>
+        <p>Above all, we specialise in tailor-made holidays that match what you imagine. Simple or luxurious, cultural or historical, we blend it all into a new travel experience.</p>
+        <p>Our team is practical and cost-conscious, and works to the needs of every traveller. That is the story behind our growth. We will keep investing in better, value-added service for the clients who are our backbone. We are only a call away for all your travel needs.</p>
+        <p>Thank you for the confidence and trust you place in VishvYatra Holidays.</p>
+        <p class="sign">Sincerely yours,<strong>Manohar Mani</strong>CEO & Managing Director</p>
+      </article>
+      {portrait && <figure class="letter-photo" style="margin:0"><img src={portrait.src} width={portrait.w} height={portrait.h} alt="Manohar Mani, CEO & Managing Director" /></figure>}
+    </div>
+  </section>
+  <Enquiry topic="Managing Director’s message" />
+</Base>

@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { site } from '../data/site';
+---
+<Base title={`Privacy Policy | ${site.name}`} description="How VishvYatra Holidays uses the details you send through the website enquiry form.">
+  <PageHero title="Privacy policy" kicker="Your details" lede="What we collect through this website, why, and who sees it." crumbs={[{ label: 'Home', href: '/' }]} code="VYH" city="Private" />
+  <section class="section">
+    <div class="wrap doc">
+      <h2>What we collect</h2>
+      <p>When you send an enquiry, we receive the name, phone number, email address (if you give one), the service you chose and your message, along with the page you sent it from. This website does not use advertising cookies or tracking scripts.</p>
+      <h2>How the form works</h2>
+      <p>The enquiry form is delivered to our office mailbox by FormSubmit (formsubmit.co), an email forwarding service. Your details pass through that service only to reach us.</p>
+      <h2>How we use it</h2>
+      <p>Only to answer your enquiry and plan your trip: to call or message you, prepare quotes and itineraries, and book what you ask us to book. We do not sell or share your details for marketing.</p>
+      <h2>When we share it</h2>
+      <p>When you book, we pass the details needed to airlines, hotels, transport operators, embassies and visa centres, insurers and other suppliers so they can provide the service.</p>
+      <h2>Your choices</h2>
+      <p>To see, correct or delete the details we hold, write to <a href={`mailto:${site.email}`}>{site.email}</a> or call <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a>.</p>
+      <h2>Contact</h2>
+      <p>{site.name}, {site.office.lines.join(', ')}.</p>
+    </div>
+  </section>
+</Base>

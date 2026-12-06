@@ -1,0 +1,1828 @@
+{
+ "africa-tour-packages": {
+  "slug": "africa-tour-packages",
+  "title": "Africa Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/africa-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "south-africa-tour-packages",
+    "image": {
+     "src": "/img/places/south-africa-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "kenya-tour-packages",
+    "image": {
+     "src": "/img/places/kenya-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "seychelles-tour-packages",
+    "image": {
+     "src": "/img/places/seychelles-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "zimbabwe-tour-packages",
+    "image": {
+     "src": "/img/places/zimbabwe-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "morocco-tour-packages",
+    "image": {
+     "src": "/img/places/morocco-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "alaska-tour-packages": {
+  "slug": "alaska-tour-packages",
+  "title": "Alaska Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/alaska-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "chelatna-lake-lodge",
+   "crystal-creek-lodge",
+   "alaskan-luxury-coast-to-coast",
+   "sheldon-chalet",
+   "denali-sampler-tour",
+   "mckinley-tour"
+  ],
+  "children": []
+ },
+ "america-tour-packages": {
+  "slug": "america-tour-packages",
+  "title": "America Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/america-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "alaska-tour-packages",
+    "image": {
+     "src": "/img/places/alaska-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "canada-tour-packages",
+    "image": {
+     "src": "/img/places/canada-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "central-america-tour-packages",
+    "image": {
+     "src": "/img/places/central-america-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "south-america-tour-packages",
+    "image": {
+     "src": "/img/places/south-america-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "usa-tour-packages",
+    "image": {
+     "src": "/img/places/usa-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "asia-tour-packages": {
+  "slug": "asia-tour-packages",
+  "title": "Asia Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/asia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "bali-tour-packages",
+    "image": {
+     "src": "/img/places/bali-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "cambodia-tour-packages",
+    "image": {
+     "src": "/img/places/cambodia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "china-tour-packages",
+    "image": {
+     "src": "/img/places/china-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "dubai-tour-packages",
+    "image": {
+     "src": "/img/places/dubai-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "hong-kong-tour-packages",
+    "image": {
+     "src": "/img/places/hong-kong-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "japan-tour-packages",
+    "image": {
+     "src": "/img/places/japan-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "korea-tour-packages",
+    "image": {
+     "src": "/img/places/korea-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "malaysia-tour-packages",
+    "image": {
+     "src": "/img/places/malaysia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "singapore-tour-packages",
+    "image": {
+     "src": "/img/places/singapore-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "philippines-tour-packages",
+    "image": {
+     "src": "/img/places/philippines-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "indonesia-tour-packages",
+    "image": {
+     "src": "/img/places/indonesia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "vietnam-tour-packages",
+    "image": {
+     "src": "/img/places/vietnam-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "thailand-tour-packages",
+    "image": {
+     "src": "/img/places/thailand-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "australia-tour-packages": {
+  "slug": "australia-tour-packages",
+  "title": "Australia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/australia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "complete-australia-new-zealand-escapade-tours",
+   "australia-highlight-tours",
+   "australia-family-vacation-tours",
+   "coastal-reverie-amazing-wildlife-tours",
+   "sydney-great-barrier-reef-tours",
+   "oceania-trips-of-australia-new-zealand",
+   "grand-tour-of-australia",
+   "australian-getaway",
+   "australian-delight",
+   "alice-springs-with-ayers-rock"
+  ],
+  "children": []
+ },
+ "bali-tour-packages": {
+  "slug": "bali-tour-packages",
+  "title": "Bali Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/bali-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "singapore-bali-special-holiday",
+   "explore-of-bali-tour",
+   "best-of-bali-with-nusa-penida",
+   "bali-with-lembogan-island",
+   "best-of-komodo-island",
+   "kintamani-with-jog-jakarta-tour",
+   "special-vacation-of-bali-with-jakarta",
+   "fun-with-family-in-bali",
+   "splendid-bali-tour",
+   "bali-island-tour",
+   "blissful-bali-tour",
+   "gili-trawangan-tour",
+   "splendour-of-baliness",
+   "bali-with-kintamani-tour",
+   "spectacular-of-lombok-island-tour"
+  ],
+  "children": []
+ },
+ "belgium-tour-packages": {
+  "slug": "belgium-tour-packages",
+  "title": "Belgium Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/belgium-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "cycle-flanders-van-eyck-cherry-beer",
+   "bike-boat-ms-mecklenburg",
+   "belgium-brussels-to-bruges",
+   "bruges-to-brussels",
+   "belgium-bike-barge",
+   "amsterdam-brussels-bound",
+   "paris-brussels-amsterdam-tour",
+   "cycling-from-brussels-to-bruges"
+  ],
+  "children": []
+ },
+ "bulgaria-tour-packages": {
+  "slug": "bulgaria-tour-packages",
+  "title": "Bulgaria Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/bulgaria-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "balkan-mountains-walk",
+   "high-peaks-of-bulgaria",
+   "the-riddles-of-the-rila-mountains",
+   "the-high-summits-of-pirin",
+   "bulgaria-coastal-adventure",
+   "rodopi-mountains",
+   "best-of-bulgaria-tours",
+   "the-most-places-in-bulgaria"
+  ],
+  "children": []
+ },
+ "cambodia-tour-packages": {
+  "slug": "cambodia-tour-packages",
+  "title": "Cambodia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/cambodia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "cambodia-grand-tour",
+   "siem-reap-phnom-penh-adventure-tour",
+   "siem-reap-angkor-highlights-package",
+   "glimpses-of-vietnam-cambodia",
+   "explore-vietnam-cambodia"
+  ],
+  "children": []
+ },
+ "canada-tour-packages": {
+  "slug": "canada-tour-packages",
+  "title": "Canada Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/canada-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "canadian-rockies-tour",
+   "explore-of-maple-tour",
+   "splendid-vancouver-west-coast-tour",
+   "canadian-rocky-mountaineer-tour",
+   "highlights-of-vancouver-whistler-tour"
+  ],
+  "children": []
+ },
+ "central-america-tour-packages": {
+  "slug": "central-america-tour-packages",
+  "title": "Central America Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/central-america-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "guatemala",
+   "costa-rica-experience",
+   "classic-costa-rica",
+   "best-of-turks-caicos-tour",
+   "best-of-jamaica",
+   "wonderful-puerto-rico-tour"
+  ],
+  "children": []
+ },
+ "china-tour-packages": {
+  "slug": "china-tour-packages",
+  "title": "China Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/china-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-china-land",
+   "beijing-shanghai-special-tour",
+   "cost-saver-of-china-tour",
+   "capital-beijing-tour",
+   "greatwall-of-china-tour"
+  ],
+  "children": []
+ },
+ "croatia-tour-packages": {
+  "slug": "croatia-tour-packages",
+  "title": "Croatia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/croatia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "zagreb-tour",
+   "best-croatia",
+   "sunshine-croatia-tour",
+   "taste-of-croatia",
+   "croatia-with-montenegro-tour",
+   "highlights-of-croatia-tour"
+  ],
+  "children": []
+ },
+ "denmark-tour-packages": {
+  "slug": "denmark-tour-packages",
+  "title": "Denmark Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/denmark-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "the-danish-baltic-sea",
+   "fairytale-denmark",
+   "cycle-copenhagen-east-zealand",
+   "grand-tour-of-denmark",
+   "cosy-denmark",
+   "the-middle-of-zealand",
+   "explore-berlin-to-copenhagen"
+  ],
+  "children": []
+ },
+ "dubai-tour-packages": {
+  "slug": "dubai-tour-packages",
+  "title": "Dubai Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/dubai-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "dubai-with-exotic-wildlife-tour",
+   "desert-of-dubai-tour",
+   "wow-dubai-tour"
+  ],
+  "children": []
+ },
+ "east-india-tour-packages": {
+  "slug": "east-india-tour-packages",
+  "title": "East India Tour Packages",
+  "kind": "india",
+  "banner": {
+   "src": "/img/places/east-india-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-shilling-tour",
+   "wonderful-shilling-guwahati-tour",
+   "wonders-of-assam-with-meghalaya",
+   "delightful-north-sikkim-tour",
+   "wow-eastern-triangle-tour",
+   "exciting-himalayan-tour",
+   "jewells-of-north-east-tour",
+   "gangtok-and-darjeeling-tour",
+   "unspoiled-special-hills-tour",
+   "blissful-eastern-hill-tour",
+   "darjeeling-and-gangtok-tour",
+   "north-east-golden-triangle-tour"
+  ],
+  "children": []
+ },
+ "egypt-tour-packages": {
+  "slug": "egypt-tour-packages",
+  "title": "Egypt Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/egypt-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "egypt-land-of-pharaohs",
+   "cairo-with-alexandria-tour",
+   "best-of-egypt"
+  ],
+  "children": []
+ },
+ "europe-tour-packages": {
+  "slug": "europe-tour-packages",
+  "title": "Europe Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/europe-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "swiss-tour-packages",
+    "image": {
+     "src": "/img/places/swiss-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "london-tour-packages",
+    "image": {
+     "src": "/img/places/london-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "greece-tour-packages",
+    "image": {
+     "src": "/img/places/greece-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "italy-tour-packages",
+    "image": {
+     "src": "/img/places/italy-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "spain-tour-packages",
+    "image": {
+     "src": "/img/places/spain-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "france-tour-packages",
+    "image": {
+     "src": "/img/places/france-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "germany-tour-packages",
+    "image": {
+     "src": "/img/places/germany-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "netherland-tour-packages",
+    "image": {
+     "src": "/img/places/netherland-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "sweden-tour-packages",
+    "image": {
+     "src": "/img/places/sweden-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "belgium-tour-packages",
+    "image": {
+     "src": "/img/places/belgium-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "croatia-tour-packages",
+    "image": {
+     "src": "/img/places/croatia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "greenland-tour-packages",
+    "image": {
+     "src": "/img/places/greenland-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "united-kingdom-tour-packages",
+    "image": {
+     "src": "/img/places/united-kingdom-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "ireland-tour-packages",
+    "image": {
+     "src": "/img/places/ireland-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "iceland-tour-packages",
+    "image": {
+     "src": "/img/places/iceland-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "bulgaria-tour-packages",
+    "image": {
+     "src": "/img/places/bulgaria-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "norway-tour-packages",
+    "image": {
+     "src": "/img/places/norway-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "hungary-tour-packages",
+    "image": {
+     "src": "/img/places/hungary-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "denmark-tour-packages",
+    "image": {
+     "src": "/img/places/denmark-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "slovakia-tour-packages",
+    "image": {
+     "src": "/img/places/slovakia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "fiji-tour-packages": {
+  "slug": "fiji-tour-packages",
+  "title": "Fiji Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/fiji-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "luxury-fiji-vacation-for-couples",
+   "amazing-fiji-islands-cruise-tours",
+   "stunning-romantic-getaway-tours-to-fiji",
+   "southern-hemisphere-island-luxury-tour-to-fiji",
+   "delightful-fiji-with-singapore",
+   "lomani-island-resort-with-mercure-nadi",
+   "tokoriki-island-resort-spa",
+   "discover-fiji"
+  ],
+  "children": []
+ },
+ "france-tour-packages": {
+  "slug": "france-tour-packages",
+  "title": "France Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/france-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "provencal-discovery",
+   "champagne-burgundy",
+   "historical-journey-of-provence",
+   "beaches-battle-of-normandy",
+   "best-combo-of-europe"
+  ],
+  "children": []
+ },
+ "germany-tour-packages": {
+  "slug": "germany-tour-packages",
+  "title": "Germany Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/germany-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "munich-free-and-easy",
+   "highlights-of-germany-austria",
+   "germany-black-forest-special",
+   "frankfurt-free-and-easy",
+   "dusseldorf-free-n-easy"
+  ],
+  "children": []
+ },
+ "greece-tour-packages": {
+  "slug": "greece-tour-packages",
+  "title": "Greece Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/greece-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "mesmerising-greece",
+   "picturesque-greece-tour",
+   "best-of-greece",
+   "taste-of-greece",
+   "athens-to-santorini-tour",
+   "classic-greece"
+  ],
+  "children": []
+ },
+ "greenland-tour-packages": {
+  "slug": "greenland-tour-packages",
+  "title": "Greenland Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/greenland-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "greenland-baffin-island",
+   "disko-bay",
+   "winter-in-illulissat-kangerlussuaq",
+   "greenland-odyssey",
+   "winter-wonderland-in-greenland",
+   "wonders-of-greenland",
+   "hiking-east-greenland",
+   "icebergs-whales-inuit-heritage"
+  ],
+  "children": []
+ },
+ "hong-kong-tour-packages": {
+  "slug": "hong-kong-tour-packages",
+  "title": "Hong Kong Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/hong-kong-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "hong-kong-escapade",
+   "happening-hong-kong-with-jeju-island",
+   "hong-kong-macau-with-disneyland",
+   "magical-hong-kong-with-macau",
+   "hong-kong-hungama-package"
+  ],
+  "children": []
+ },
+ "hungary-tour-packages": {
+  "slug": "hungary-tour-packages",
+  "title": "Hungary Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/hungary-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-budapest-to-dubrovnik-tour-places",
+   "tour-prague-budapest-and-croatia-packages",
+   "central-europe-tour-berlin-prague-vienna",
+   "romantic-austria-luxury-tour-down-the-danube",
+   "best-of-prague-budapest-tour",
+   "wine-alpine-splendor-tour-in-europe"
+  ],
+  "children": []
+ },
+ "iceland-tour-packages": {
+  "slug": "iceland-tour-packages",
+  "title": "Iceland Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/iceland-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "getaway-to-iceland-for-couples",
+   "volcano-golden-circle-vacation-tour",
+   "trekking-in-iceland-tour",
+   "essential-iceland-tour",
+   "touring-iceland-hidden-trails",
+   "best-iceland-tours",
+   "adventure-iceland-tours",
+   "inspirational-landscape-of-iceland-tour",
+   "family-friendly-iceland-tour",
+   "a-winter-tour-iceland",
+   "highlights-of-iceland-tour",
+   "iceland-tours"
+  ],
+  "children": []
+ },
+ "indonesia-tour-packages": {
+  "slug": "indonesia-tour-packages",
+  "title": "Indonesia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/indonesia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "singapore-with-bintan-island",
+   "singapore-bali-special-holiday",
+   "explore-of-bali-tour",
+   "best-of-bali-with-nusa-penida",
+   "bali-with-lembogan-island",
+   "best-of-komodo-island",
+   "kintamani-with-jog-jakarta-tour",
+   "special-vacation-of-bali-with-jakarta",
+   "fun-with-family-in-bali",
+   "splendid-bali-tour",
+   "bali-island-tour",
+   "blissful-bali-tour",
+   "gili-trawangan-tour",
+   "splendour-of-baliness",
+   "bali-with-kintamani-tour",
+   "spectacular-of-lombok-island-tour"
+  ],
+  "children": []
+ },
+ "ireland-tour-packages": {
+  "slug": "ireland-tour-packages",
+  "title": "Ireland Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/ireland-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "the-grand-british-isles-tour",
+   "the-fairways-of-ireland-golf-vacation",
+   "irish-castle-tour",
+   "wild-ireland-tours",
+   "escorted-tours-of-seniors",
+   "myths-legends-ireland-tours",
+   "charming-castles-family-tours",
+   "luxurious-exploration-of-the-emerald-isle",
+   "ireland-luxury-tours",
+   "essential-ireland-vacation-packages"
+  ],
+  "children": []
+ },
+ "island-tour-packages": {
+  "slug": "island-tour-packages",
+  "title": "Island Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/island-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "madagascar-tour-packages",
+    "image": {
+     "src": "/img/places/madagascar-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "maldives-tour-packages",
+    "image": {
+     "src": "/img/places/maldives-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "mauritius-tour-packages",
+    "image": {
+     "src": "/img/places/mauritius-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "reunion-tour-packages",
+    "image": {
+     "src": "/img/places/reunion-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "sri-lanka-tour-packages",
+    "image": {
+     "src": "/img/places/sri-lanka-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "israel-tour-packages": {
+  "slug": "israel-tour-packages",
+  "title": "Israel Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/israel-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "bible-tour-of-israel",
+   "blissfull-holyland-tour",
+   "best-of-israel-tour"
+  ],
+  "children": []
+ },
+ "italy-tour-packages": {
+  "slug": "italy-tour-packages",
+  "title": "Italy Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/italy-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "classical-italy",
+   "italian-vacation-venice-milan-florence-rome",
+   "best-of-italy-tours",
+   "splendid-northern-italy-tour",
+   "the-italian-dream",
+   "highlights-of-italy"
+  ],
+  "children": []
+ },
+ "japan-tour-packages": {
+  "slug": "japan-tour-packages",
+  "title": "Japan Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/japan-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "explore-japan-with-seoul",
+   "essential-of-japan",
+   "japan-express-tour",
+   "japan-adventure",
+   "best-of-japan",
+   "japan-unrivalled",
+   "wonders-of-japan"
+  ],
+  "children": []
+ },
+ "jordan-tour-packages": {
+  "slug": "jordan-tour-packages",
+  "title": "Jordan Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/jordan-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "treasures-of-jordan-tour",
+   "highlights-of-jordan"
+  ],
+  "children": []
+ },
+ "kenya-tour-packages": {
+  "slug": "kenya-tour-packages",
+  "title": "Kenya Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/kenya-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "samburu-safari-masai-mara-tour",
+   "adventure-of-kenyan-safari",
+   "mid-luxury-kenyan-safari-tour",
+   "scenic-kenya-tour"
+  ],
+  "children": []
+ },
+ "korea-tour-packages": {
+  "slug": "korea-tour-packages",
+  "title": "Korea Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/korea-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-seoul",
+   "korea-express",
+   "south-korea-explorer",
+   "happening-hong-kong-with-jeju-islands",
+   "dynamic-south-korea",
+   "the-soul-of-south-korea",
+   "explore-japan-with-seoul"
+  ],
+  "children": []
+ },
+ "london-tour-packages": {
+  "slug": "london-tour-packages",
+  "title": "London Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/london-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "great-britain-with-ireland-tour",
+   "london-scotland-wales-tour",
+   "enchanting-london-with-scotland",
+   "historic-london-beauty",
+   "mono-london-tour",
+   "cost-saver-london-tour"
+  ],
+  "children": []
+ },
+ "madagascar-tour-packages": {
+  "slug": "madagascar-tour-packages",
+  "title": "Madagascar Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/madagascar-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-madagascar-tour",
+   "exotic-madagascar-island-tour"
+  ],
+  "children": []
+ },
+ "malaysia-tour-packages": {
+  "slug": "malaysia-tour-packages",
+  "title": "Malaysia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/malaysia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "singapore-langkawi-tour",
+   "scenic-singapore-with-kl",
+   "legoland-special-with-melaka-holiday",
+   "bliss-of-kuala-lumpur-with-langkawi",
+   "kuala-lumpur-and-kota-kinabalusabah",
+   "kuala-lumpur-with-tamana",
+   "sabah-vacations",
+   "best-of-cameron-pangkor-island",
+   "sarawak-secrets"
+  ],
+  "children": []
+ },
+ "maldives-tour-packages": {
+  "slug": "maldives-tour-packages",
+  "title": "Maldives Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/maldives-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "luxury-escape-at-cocoon-maldives",
+   "paradise-of-honeymooners",
+   "coco-palm-dhuni-kolhu-resort",
+   "coco-bodhu-hithi-resort"
+  ],
+  "children": []
+ },
+ "mauritius-tour-packages": {
+  "slug": "mauritius-tour-packages",
+  "title": "Mauritius Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/mauritius-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "wonders-of-mauritius-tour",
+   "beautiful-mauritius",
+   "scenic-mauritius",
+   "mesmerizing-mauritius"
+  ],
+  "children": []
+ },
+ "middle-east": {
+  "slug": "middle-east",
+  "title": "Middle East Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/middle-east.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "egypt-tour-packages",
+    "image": {
+     "src": "/img/places/egypt-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "israel-tour-packages",
+    "image": {
+     "src": "/img/places/israel-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "jordan-tour-packages",
+    "image": {
+     "src": "/img/places/jordan-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "oman-tour-packages",
+    "image": {
+     "src": "/img/places/oman-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "qatar-tour-packages",
+    "image": {
+     "src": "/img/places/qatar-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "uae-tour-packages",
+    "image": {
+     "src": "/img/places/uae-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "turkey-tour-packages",
+    "image": {
+     "src": "/img/places/turkey-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "morocco-tour-packages": {
+  "slug": "morocco-tour-packages",
+  "title": "Morocco Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/morocco-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "explore-discover-of-morocco",
+   "best-of-morocco",
+   "mesmerising-cities-of-morocco"
+  ],
+  "children": []
+ },
+ "netherland-tour-packages": {
+  "slug": "netherland-tour-packages",
+  "title": "Netherland Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/netherland-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "cologne-amsterdam-tours",
+   "cruise-on-the-ijsselmeer-one-of-hollands-treasures",
+   "northern-route",
+   "amsterdam-pride-tours",
+   "holland-cruise-tours",
+   "amsterdam-with-brussels-tour",
+   "european-tasteful-delight",
+   "amsterdam-free-and-easy"
+  ],
+  "children": []
+ },
+ "new-zealand-tour-packages": {
+  "slug": "new-zealand-tour-packages",
+  "title": "New Zealand Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/new-zealand-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "complete-australia-new-zealand-escapade-tours",
+   "scenic-lord-of-rings-exploration-of-new-zealand-tours",
+   "marvels-of-new-zealand-tours",
+   "classic-coast-to-coast-new-zealand",
+   "spectacular-nature-to-sparkling-cityscapes",
+   "oceania-trips-of-australia-new-zealand",
+   "lakes-glacier-tour-new-zealand",
+   "stunning-new-zealand",
+   "northern-splendour",
+   "majestic-new-zealand"
+  ],
+  "children": []
+ },
+ "north-india-tour-packages": {
+  "slug": "north-india-tour-packages",
+  "title": "North India Tour Packages",
+  "kind": "india",
+  "banner": {
+   "src": "/img/places/north-india-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "bir-billing-with-dharmshala-day-hiking",
+   "best-of-himachal-prdesh",
+   "heaven-on-earth-kashmir",
+   "chardham-yatra",
+   "haridwar-rishikesh-tour",
+   "enchanting-north-india-tour",
+   "wow-shimla-manali-tour",
+   "wonderful-kashmir-tour",
+   "special-rajasthan-holiday-tour",
+   "amazing-himachal-tour",
+   "charming-srinagar-gulmarg-tour",
+   "awesome-rajasthan-special-tour",
+   "dlightful-corbett-nainital-tour",
+   "nainital-special-tour",
+   "super-saver-delhi-mathura-tour",
+   "holy-varanasi-allahabad-tour",
+   "fabulous-haridwar-mussoorie-tour",
+   "enchanting-nainital-mussorie-tour",
+   "exotic-corbett-nainital-tour",
+   "best-ever-uttaranchal-tour",
+   "nainital-raniketh-tour",
+   "agra-delhi-tour-packages",
+   "varanasi-bodh-gaya-tour-package",
+   "grand-uttaranchal-tour-package",
+   "historical-rajasthan-tour"
+  ],
+  "children": []
+ },
+ "norway-tour-packages": {
+  "slug": "norway-tour-packages",
+  "title": "Norway Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/norway-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "a-holiday-tour-of-finland-norway",
+   "cruising-the-norwegian-coast-tours",
+   "norway-finland-aurora-borealis-highlights-trip",
+   "the-ultimate-svalbard-arctic-expedition-tour",
+   "frozen-inspired-autumn-family-tours",
+   "frozen-inspired-winter-family-tour"
+  ],
+  "children": []
+ },
+ "oman-tour-packages": {
+  "slug": "oman-tour-packages",
+  "title": "Oman Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/oman-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-muscat-tour",
+   "taste-of-oman-tour",
+   "gem-of-oman-tour",
+   "oman-delight-tour"
+  ],
+  "children": []
+ },
+ "pacific-tour-packages": {
+  "slug": "pacific-tour-packages",
+  "title": "Pacific Tour Packages",
+  "kind": "region",
+  "banner": {
+   "src": "/img/places/pacific-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [],
+  "children": [
+   {
+    "slug": "australia-tour-packages",
+    "image": {
+     "src": "/img/places/australia-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "fiji-tour-packages",
+    "image": {
+     "src": "/img/places/fiji-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   },
+   {
+    "slug": "new-zealand-tour-packages",
+    "image": {
+     "src": "/img/places/new-zealand-tour-packages-card.webp",
+     "w": 290,
+     "h": 290
+    }
+   }
+  ]
+ },
+ "philippines-tour-packages": {
+  "slug": "philippines-tour-packages",
+  "title": "Philippines Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/philippines-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "scenic-philippines-tour",
+   "explore-philippines",
+   "mystic-philippines-tour",
+   "best-of-philippines"
+  ],
+  "children": []
+ },
+ "qatar-tour-packages": {
+  "slug": "qatar-tour-packages",
+  "title": "Qatar Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/qatar-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "blissful-doha-special-tour",
+   "express-qatar-tour"
+  ],
+  "children": []
+ },
+ "reunion-tour-packages": {
+  "slug": "reunion-tour-packages",
+  "title": "Reunion Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/reunion-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "reunion-island-free-and-easy",
+   "best-of-reunion-island",
+   "fantastic-reunion-island-tour"
+  ],
+  "children": []
+ },
+ "seychelles-tour-packages": {
+  "slug": "seychelles-tour-packages",
+  "title": "Seychelles Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/seychelles-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "island-luxury",
+   "best-island-with-constance",
+   "seychelles-island-hopping",
+   "islands-on-a-budget-with-berjaya"
+  ],
+  "children": []
+ },
+ "singapore-tour-packages": {
+  "slug": "singapore-tour-packages",
+  "title": "Singapore Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/singapore-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "singapore-including-sentosa-island",
+   "best-of-resorts-world-island",
+   "best-of-marina-baysands",
+   "singapore-with-bintan-island",
+   "singapore-bali-special-holiday",
+   "singapore-free-easy-tour",
+   "delightful-singapore",
+   "beauty-of-singapore",
+   "blissfull-singapore",
+   "sentosa-sunset-special-holiday",
+   "merilion-city-of-singapore",
+   "sinagpore-malaka-tour",
+   "singapore-with-night-safari",
+   "mesmerizing-singapore",
+   "singapore-langkawi-tour",
+   "scenic-singapore-with-kl"
+  ],
+  "children": []
+ },
+ "slovakia-tour-packages": {
+  "slug": "slovakia-tour-packages",
+  "title": "Slovakia Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/slovakia-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "a-taste-of-slovakia-tours",
+   "classic-high-tatras-holiday",
+   "bratislava-surrondings",
+   "hiking-bohemia-moravia-the-tatras",
+   "family-slovakia-winter-tours",
+   "krakow-to-budapest-adventure",
+   "highlights-of-slovakia",
+   "hiking-of-slovakia-tours"
+  ],
+  "children": []
+ },
+ "south-africa-tour-packages": {
+  "slug": "south-africa-tour-packages",
+  "title": "South Africa Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/south-africa-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "south-african-highlights-tour",
+   "splendid-south-africa-tour",
+   "best-of-south-africa",
+   "garden-route-safari-of-south-africa",
+   "gateway-of-durban-tour"
+  ],
+  "children": []
+ },
+ "south-america-tour-packages": {
+  "slug": "south-america-tour-packages",
+  "title": "South America Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/south-america-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-south-america-tour",
+   "splendid-south-america",
+   "special-holidays-of-trinidad-with-tobago",
+   "best-of-turks-caicos-tours",
+   "amazing-brazil-tour"
+  ],
+  "children": []
+ },
+ "south-india-tour-packages": {
+  "slug": "south-india-tour-packages",
+  "title": "South India Tour Packages",
+  "kind": "india",
+  "banner": {
+   "src": "/img/places/south-india-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "mystic-marine-trails",
+   "discover-the-picturesque-andaman",
+   "magical-andaman-tour",
+   "spiritual-south-india-tour",
+   "super-saver-holiday-package",
+   "exciting-special-hill-tour-package",
+   "wonders-of-kerala",
+   "enchanting-kerala-6-days-7-nights",
+   "best-of-kerala-tour-package",
+   "marvelous-kerala-with-alleppey",
+   "enchanting-kerala-delight",
+   "exotic-tamil-nadu-travel-package",
+   "misty-coorg-tour",
+   "best-of-vizag-araku-valley-tour",
+   "delightful-hyderabad-tour",
+   "mesmerising-kerala-backwaters-tour",
+   "temple-of-madurai-kodaikanal-tour",
+   "chennai-tirupati-darshan-tour",
+   "amazing-andaman-tour",
+   "discover-unexplored-andman",
+   "scenic-andaman-portblair-tour",
+   "glimpse-of-andaman-islands-tour",
+   "best-of-havelock-island-tour",
+   "wayanad-hills-tour",
+   "wonderful-kerala-tour",
+   "blessings-of-south-pilgrimage-tour"
+  ],
+  "children": []
+ },
+ "spain-tour-packages": {
+  "slug": "spain-tour-packages",
+  "title": "Spain Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/spain-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "classic-of-spanish-tour",
+   "spain-special-vacation",
+   "madrid-to-barcelona",
+   "spain-and-portugal-tour",
+   "seville-ronda-granada-tour",
+   "highlights-of-spain"
+  ],
+  "children": []
+ },
+ "sri-lanka-tour-packages": {
+  "slug": "sri-lanka-tour-packages",
+  "title": "Sri Lanka Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/sri-lanka-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "colombo-of-colombo-with-kandy-tour",
+   "colombo-with-nuwara-eliya-tour",
+   "best-to-sri-lanka",
+   "city-of-colombo-tour",
+   "bentota-kandy-colombo-combo-tour"
+  ],
+  "children": []
+ },
+ "sweden-tour-packages": {
+  "slug": "sweden-tour-packages",
+  "title": "Sweden Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/sweden-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "jewells-of-scandinavian",
+   "scandinavia-with-cruise-tour",
+   "south-sweden-with-train-experience",
+   "stockholm-free-n-easy"
+  ],
+  "children": []
+ },
+ "swiss-tour-packages": {
+  "slug": "swiss-tour-packages",
+  "title": "Swiss Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/swiss-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "france-switzerland-tour",
+   "european-getaway",
+   "golden-pass-tour-of-europe",
+   "best-of-mount-titlis-tour",
+   "italy-with-swiss-vacation",
+   "swiss-to-paris-experience",
+   "tops-of-switzerland",
+   "spectacular-of-zurich",
+   "delightful-zermatt",
+   "express-swiss-with-paris"
+  ],
+  "children": []
+ },
+ "thailand-tour-packages": {
+  "slug": "thailand-tour-packages",
+  "title": "Thailand Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/thailand-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "amazing-special-of-thailand",
+   "thailand-island-hopper",
+   "koh-samui-with-safari-world",
+   "intro-of-thailand",
+   "chiagmai-temple-with-bangkok",
+   "phuket-island-getaway-tour",
+   "funfilled-thailand-tour",
+   "bangkok-and-phuket-island",
+   "bangkok-pattaya-special",
+   "bangkok-including-safari-world",
+   "city-of-jewel-bangkok",
+   "beauty-of-jamesbond-island-tour",
+   "glimpse-of-thailand",
+   "bangkok-including-chiang-mai",
+   "explore-of-thailand",
+   "splendid-thailand",
+   "phuket-phi-phi-island-tour",
+   "life-style-of-pattaya-tour",
+   "thailand-experience",
+   "island-special-thailand",
+   "classic-thailand-family-tour",
+   "beauty-of-thailand",
+   "city-bangkok-tour"
+  ],
+  "children": []
+ },
+ "turkey-tour-packages": {
+  "slug": "turkey-tour-packages",
+  "title": "Turkey Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/turkey-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-istanbul-with-cappadocia",
+   "taste-of-turkish-delight",
+   "glimpse-of-turkey",
+   "istanbul-free-and-easy",
+   "istanbul-with-antalya-tour",
+   "getaway-of-cappadocia",
+   "exotic-turkey-tour"
+  ],
+  "children": []
+ },
+ "uae-tour-packages": {
+  "slug": "uae-tour-packages",
+  "title": "UAE Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/uae-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "dubai-with-exotic-wildlife-tour",
+   "desert-of-dubai-tour",
+   "getaway-to-dubai-abu-dhabi",
+   "dubai-best-water-sports-tour",
+   "fun-family-dubai-tour",
+   "honeymoon-delight-of-dubai",
+   "intro-dubai",
+   "dubai-shopping-festival-tour",
+   "cost-saver-dubai-city-tour"
+  ],
+  "children": []
+ },
+ "united-kingdom-tour-packages": {
+  "slug": "united-kingdom-tour-packages",
+  "title": "United Kingdom Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/united-kingdom-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "the-gread-tour-of-great-britain",
+   "shakespeare-tour",
+   "dublin-london-tours",
+   "england-scotland-tours",
+   "downton-abbey-tours",
+   "best-of-british-isles-vacation-tour",
+   "england-jurassic-family-tour",
+   "historical-exploration-tour-of-southern-england",
+   "golden-route-of-london-paris-amsterdam",
+   "london-paris-swiss"
+  ],
+  "children": []
+ },
+ "usa-tour-packages": {
+  "slug": "usa-tour-packages",
+  "title": "USA Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/usa-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-west-coast-tour",
+   "grand-canyon-tour",
+   "amazing-west-coast",
+   "best-of-niagara-falls-with-buffalo",
+   "orlando-tour"
+  ],
+  "children": []
+ },
+ "vietnam-tour-packages": {
+  "slug": "vietnam-tour-packages",
+  "title": "Vietnam Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/vietnam-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "just-vietnam-tour",
+   "vietnam-with-cambodia-tour",
+   "best-of-vietnam",
+   "historic-vietnam-cambodia",
+   "ultimate-vietnam",
+   "express-vietnam-cambodia",
+   "highlight-of-ancient-wonders",
+   "scenic-hanoi-with-halong-bay",
+   "vietnam-cambodia-tour",
+   "splendours-of-vietnam-and-cambodia"
+  ],
+  "children": []
+ },
+ "west-india-tour-packages": {
+  "slug": "west-india-tour-packages",
+  "title": "West India Tour Packages",
+  "kind": "india",
+  "banner": {
+   "src": "/img/places/west-india-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "orient-tour-west-coast-india",
+   "gateway-to-west-south-india",
+   "buddhist-pilgrimage-tour-india",
+   "fascinating-rajasthan-with-beach-tour",
+   "mysore-goa-tour",
+   "best-of-gujarat-tour",
+   "splendors-of-gujarat",
+   "ajanta-ellora-cave-tour",
+   "goa-special-tour",
+   "pune-mahabaleshwar-packages",
+   "mumbai-aurangabad-ellora-tour-package",
+   "summer-special-holiday-package"
+  ],
+  "children": []
+ },
+ "zimbabwe-tour-packages": {
+  "slug": "zimbabwe-tour-packages",
+  "title": "Zimbabwe Tour Packages",
+  "kind": "country",
+  "banner": {
+   "src": "/img/places/zimbabwe-tour-packages.webp",
+   "w": 1350,
+   "h": 430
+  },
+  "tours": [
+   "best-of-zimbabwe-tour"
+  ],
+  "children": []
+ }
+}

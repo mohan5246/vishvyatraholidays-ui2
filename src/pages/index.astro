@@ -1,0 +1,526 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Globe from '../components/Globe.astro';
+import Enquiry from '../components/Enquiry.astro';
+import { site, nav } from '../data/site';
+import { destination, counts } from '../data/catalog';
+
+import trendFrance from '../assets/photos/trend-france.jpg';
+import trendSingapore from '../assets/photos/trend-singapore.jpg';
+import trendSouthAfrica from '../assets/photos/trend-south-africa.jpg';
+import trendItaly from '../assets/photos/trend-italy.jpg';
+import trendThailand from '../assets/photos/trend-thailand.jpg';
+import trendMalaysia from '../assets/photos/trend-malaysia.jpg';
+import themeFamily from '../assets/photos/theme-family.jpg';
+import themeEducational from '../assets/photos/theme-educational.jpg';
+import themeCruise from '../assets/photos/theme-cruise.png';
+import themeAdventure from '../assets/photos/theme-adventure.jpg';
+import themeHoneymoon from '../assets/photos/theme-honeymoon.jpg';
+import tripCastle from '../assets/photos/trip-group-castle.jpg';
+import tripBoat from '../assets/photos/trip-boat.jpg';
+import tripHoneymoon from '../assets/photos/trip-honeymoon-room.jpg';
+import tripBeach from '../assets/photos/trip-beach-group.jpg';
+import tripTemple from '../assets/photos/trip-temple-group.jpg';
+import tripRocks from '../assets/photos/trip-rocks.jpg';
+
+// ---------- Departures board (hero). Every row links to a real destination page. ----------
+// `listing` is the old destination page; `only` narrows a region list to one state.
+const board = [
+  { name: 'MALAYSIA', region: 'ASIA', listing: 'malaysia-tour-packages' },
+  { name: 'KERALA', region: 'SOUTH INDIA', listing: 'south-india-tour-packages', only: ['Kerala', 'Munnar', 'Alleppey', 'Kovalam', 'Thekkady', 'backwater'] },
+  { name: 'VIETNAM', region: 'ASIA', listing: 'vietnam-tour-packages' },
+  { name: 'ICELAND', region: 'EUROPE', listing: 'iceland-tour-packages' },
+  { name: 'KASHMIR', region: 'NORTH INDIA', listing: 'north-india-tour-packages', only: ['Kashmir', 'Srinagar', 'Gulmarg', 'Pahalgam'] },
+  { name: 'TURKEY', region: 'EUROPE', listing: 'turkey-tour-packages' },
+  { name: 'THAILAND', region: 'ASIA', listing: 'thailand-tour-packages' },
+  { name: 'DUBAI', region: 'MIDDLE EAST', listing: 'dubai-tour-packages' },
+  { name: 'SINGAPORE', region: 'ASIA', listing: 'singapore-tour-packages' },
+  { name: 'BALI', region: 'ISLAND', listing: 'bali-tour-packages' },
+].map((r) => {
+  const tours = destination(r.listing, r.only).count;
+  return { ...r, href: `/${r.listing}/`, tours, status: `${tours} ${tours === 1 ? 'TOUR' : 'TOURS'}`, chars: r.name.padEnd(10, ' ').slice(0, 10).split('') };
+});
+
+const ticker = ['Malaysia', 'Kerala', 'Vietnam', 'Iceland', 'Kashmir', 'Turkey', 'Thailand', 'Dubai', 'Singapore', 'Bali'];
+
+// ---------- Five desks: the core services ----------
+const desks = [
+  { title: 'Holidays', line: 'Domestic and international tours: family, honeymoon, pilgrimage, adventure, cruise and tailor-made.', icon: 'sun', need: 'International Tours' },
+  { title: 'MICE & Events', line: 'Meetings, incentives, conferences, trade fairs and destination weddings, planned end to end.', icon: 'event', need: 'MICE / Events' },
+  { title: 'Visa & Passport', line: 'Visa applications, passport issue and renewal, attestation and the documents around them.', icon: 'visa', need: 'Visa Services' },
+  { title: 'Flights & Hotels', line: 'Domestic and international air tickets, with hotel stays booked to match.', icon: 'plane', need: 'Flight Booking' },
+  { title: 'Transport', line: 'Cabs, tempo travellers and coaches with maintained vehicles and courteous drivers.', icon: 'car', need: 'Cabs / Vehicle Rentals' },
+].map((d, i) => ({ ...d, no: String(i + 1).padStart(2, '0') }));
+
+const specialties = ['MICE', 'Trade fairs', 'Destination weddings', 'Tailor-made tours', 'Domestic tours', 'International tours', 'Family tours', 'Pilgrimage tours', 'Adventure tours', 'Cruise packages', 'Visa services', 'Transport', 'Industrial & educational visits', 'Day excursions', 'Birthday parties', 'Honeymoons', 'Friends’ get-togethers & association meets'];
+
+const stamps = ['s-teal r-a', 's-orange r-b', 's-navy r-c'];
+const values = [
+  ['Trust', 'Building long-term relationships through honesty and reliability.'],
+  ['Transparency', 'Clear communication and genuine travel advice.'],
+  ['Customer Commitment', 'Personal attention and exceptional service.'],
+  ['Innovation', 'Continuously improving travel experiences and service quality.'],
+  ['Professional Excellence', 'Expert travel guidance held to high service standards.'],
+  ['Passion for Travel', 'Helping people explore the world with confidence and comfort.'],
+].map(([title, line], i) => ({ title, line, no: String(i + 1).padStart(2, '0'), stamp: stamps[i % 3] }));
+
+const services = [
+  { title: 'MICE Services', line: 'Meetings, incentives, conferences and exhibitions: venues, travel and stays for groups of any size.', icon: 'mice', href: '/mice/' },
+  { title: 'Trade Fair', line: 'Travel, stays and logistics for exhibitors and visitors at fairs in India and abroad.', icon: 'fair', href: '/trade-fair/' },
+  { title: 'Transport', line: 'Cabs and vehicle rentals for airport runs, outstation trips and group tours.', icon: 'car', href: '/transport/' },
+  { title: 'Visa Services', line: 'Tourist, business and student visas, with document checks before you apply.', icon: 'visa', href: '/visa-services/' },
+  { title: 'Air Ticketing', line: 'Domestic and international flights at fares we compare for you.', icon: 'plane', href: '/air-ticketing/' },
+  { title: 'Forex', line: 'Foreign currency and travel cards, sorted before you fly.', icon: 'forex', href: '/forex-trading-services/' },
+  { title: 'Destination Wedding', line: 'Venues, décor, guest travel and stays for weddings away from home.', icon: 'rings', href: '/destination-wedding/' },
+].map((s, i) => ({ ...s, no: String(i + 1).padStart(2, '0') }));
+
+const moreServices = [
+  { label: 'Hotel Booking', href: '/hotel-booking/' },
+  { label: 'Passport Services', href: '/passport-services/' },
+  { label: 'Tailor-Made Tours', href: '/taylor-made-tours/' },
+  { label: 'Luxury Tours', href: '/luxury-tours/' },
+  { label: 'Travel Insurance', href: '/travel-insurance/' },
+];
+
+// ---------- Trending tours as boarding passes. Counts and places come from the catalogue. ----------
+const bands = ['band-teal', 'band-orange', 'band-navy'];
+// `places`: highlights line, taken from the titles of the real packages on each destination page.
+const passes = [
+  { code: 'CDG', city: 'Paris', country: 'FRANCE', title: 'Visit Paris & France', listing: 'france-tour-packages', places: 'Paris · Provence · Normandy · Champagne & Burgundy', img: trendFrance, alt: 'A couple embracing in front of the Eiffel Tower, Paris' },
+  { code: 'SIN', city: 'Singapore', country: 'SINGAPORE', title: 'Beautiful Singapore', listing: 'singapore-tour-packages', places: 'Sentosa · Marina Bay Sands · Night Safari · Bintan Island', img: trendSingapore, alt: 'Laser show over Marina Bay Sands, Singapore, at night' },
+  { code: 'CPT', city: 'Cape Town', country: 'SOUTH AFRICA', title: 'Cape Town & South Africa', listing: 'south-africa-tour-packages', places: 'Cape Town · Garden Route · Safari · Durban', img: trendSouthAfrica, alt: 'Cape Town coastline lit up at dusk beneath the mountains' },
+  { code: 'FCO', city: 'Rome', country: 'ITALY', title: 'Bellagio & the best of Italy', listing: 'italy-tour-packages', places: 'Venice · Milan · Florence · Rome · Northern Lakes', img: trendItaly, alt: 'Yellow lakeside villa in Bellagio on Lake Como, Italy' },
+  { code: 'BKK', city: 'Bangkok', country: 'THAILAND', title: 'Amazing Thailand', listing: 'thailand-tour-packages', places: 'Bangkok · Pattaya · Phuket · Phi Phi · Koh Samui · Chiang Mai', img: trendThailand, alt: 'Limestone islands rising from turquoise water, Phang Nga Bay, Thailand' },
+  { code: 'KUL', city: 'Kuala Lumpur', country: 'MALAYSIA', title: 'Trip to Malaysia', listing: 'malaysia-tour-packages', places: 'Kuala Lumpur · Langkawi · Melaka · Sabah · Cameron Highlands', img: trendMalaysia, alt: 'Petronas Twin Towers and the Kuala Lumpur skyline' },
+].map((p, i) => {
+  const d = destination(p.listing);
+  return {
+    ...p,
+    href: `/${p.listing}/`,
+    band: bands[i % 3],
+    tours: d.count,
+    days: d.days ?? 'On request',
+    places: p.places || d.places(5, [p.city]).join(' · '),
+  };
+});
+
+// ---------- Trip themes as luggage tags ----------
+const tagCls = ['t-teal', 't-yellow', 't-navy', 't-orange', 't-mint'];
+const tags = [
+  { title: 'Family Tours', line: 'Routes that work for grandparents and toddlers alike.', href: '/family-tours/', img: themeFamily, alt: 'A family running along a jetty towards a boat' },
+  { title: 'Educational Tours', line: 'School and college trips, industrial and educational visits.', href: '/educational-tours/', img: themeEducational, alt: 'Students with backpacks outside the Colosseum in Rome' },
+  { title: 'Cruise Packages', line: 'Life at sea, booked and sorted end to end.', href: '/cruise-packages/', img: themeCruise, alt: 'A large cruise ship docked at port' },
+  { title: 'Adventure Tours', line: 'Treks, hikes and the occasional hot-air balloon.', href: '/adventure-tours/', img: themeAdventure, alt: 'A hiker with trekking poles beside a mountain lake' },
+  { title: 'Honeymoon Packages', line: 'Quiet beaches, private villas and slow mornings for two.', href: '/honey-moon-packages/', img: themeHoneymoon, alt: 'A couple watching the sunset over the sea' },
+].map((t, i) => ({ ...t, no: String(i + 1).padStart(2, '0'), cls: tagCls[i] }));
+
+const regions = nav.international.map((r, i) => ({ ...r, no: String(i + 1).padStart(2, '0') }));
+
+const why = [
+  ['End-to-end travel management', 'Flights, hotels, visas and transfers, handled in one place.'],
+  ['Personalised trip planning', 'No copy-paste itineraries. Every trip is planned for you.'],
+  ['Every enquiry handled by professionals', 'Travel people who know the destinations, not a call script.'],
+  ['Transparent pricing', 'Clear, honest pricing with no hidden charges.'],
+  ['Handpicked hotels and verified services', 'Stays and partners we have checked ourselves.'],
+  ['A dedicated trip coordinator', 'One point of contact before and during the trip.'],
+  ['Fast visa and documentation support', 'Paperwork handled quickly and correctly.'],
+  ['24/7 support during your trip', 'Someone to call, whatever the hour.'],
+  ['Quick response on call and WhatsApp', 'Ask a question, get an answer.'],
+  ['Trusted by repeat customers and referrals', 'Many of our travellers come back, and bring friends.'],
+  ['Safe and comfortable travel', 'Your safety and comfort come first.'],
+].map(([title, line], i) => ({ title, line, no: String(i + 1).padStart(2, '0') }));
+
+// VishvYatra's own trip photographs (from the old site's gallery).
+const gallery = [
+  { k: 'GROUP TOURS', t: 'Travelling together', img: tripCastle, h: 'h-l', alt: 'A VishvYatra tour group posing outside a historic stone building' },
+  { k: 'ON THE WATER', t: 'Island hopping', img: tripBoat, h: 'h-s', alt: 'Travellers in life jackets on a speedboat ride' },
+  { k: 'HONEYMOONS', t: 'A room made ready', img: tripHoneymoon, h: 'h-m', alt: 'A honeymoon suite decorated with rose petals and balloons' },
+  { k: 'FAMILY TRIPS', t: 'Beach days', img: tripBeach, h: 'h-m', alt: 'A large family group on a beach' },
+  { k: 'ADVENTURE', t: 'Up on the rocks', img: tripRocks, h: 'h-s', alt: 'Travellers climbing a rocky hilltop' },
+  { k: 'SIGHTSEEING', t: 'Temples & wonders', img: tripTemple, h: 'h-l', alt: 'A VishvYatra group on the steps of an ornate temple' },
+];
+
+// Real reviews from the old site (Google reviews), quoted as written.
+const reviews = [
+  { name: 'Sona Sherlin', trip: 'FRANCE', quote: 'Everything was perfectly organized from start to finish. The itinerary was well planned, covering all the major attractions without any rush. The hotel arrangements, transport, and overall coordination were excellent.' },
+  { name: 'Ragunandan Ganapathy', trip: 'VIETNAM · THAILAND · DUBAI', quote: 'Great Service. Very dedicated team. Highly recommend them for your family trips. We have personally done trips to Vietnam, Thailand and Dubai through their service and had a fantastic trip experience through them.' },
+  { name: 'Khalid Ahamed R', trip: 'MANALI · SHIMLA · AGRA · DELHI · 7 DAYS', quote: 'The entire trip was very well planned and executed in a very short span. All arrangements, including travel, accommodation, and sightseeing, were comfortable and family-friendly.' },
+];
+
+const mapsReviews = 'https://www.google.com/maps/search/?api=1&query=VishvYatra+Holidays+Puducherry';
+---
+<Base
+  title="VishvYatra Holidays | Tour Packages & Travel Agency in Puducherry"
+  description="Domestic and international tour packages, visas, passports, air tickets, MICE and transport from VishvYatra Holidays, Puducherry. Call +91 98400 90644 or send an enquiry."
+  current="home"
+>
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <Globe class="hero-globe" />
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker reveal">Pondicherry · {site.experience} years of travel</p>
+        <h1 id="hero-title" class="reveal" style="--d:60ms">From Pondicherry to <span class="hl">anywhere</span> on the map.</h1>
+        <p class="hero-sub reveal" style="--d:120ms">Holidays, events, visas, tickets and transport, handled end to end by a team that picks up the phone. You choose the place. We take care of the rest.</p>
+        <div class="hero-actions reveal" style="--d:180ms">
+          <a class="btn-go lg" href="#enquire">Get a Quote <Icon name="arrow" size={18} width={2.2} /></a>
+          <a class="hero-alt" href="#trending">See trending tours</a>
+        </div>
+        <p class="hero-talk reveal" style="--d:240ms">Prefer to talk? Call <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a> or <a href={site.whatsapp}>WhatsApp us</a>.</p>
+      </div>
+
+      <div class="hero-board-wrap reveal" style="--d:200ms">
+        <svg class="hero-orbit" aria-hidden="true" viewBox="0 0 600 220" fill="none">
+          <path d="M10 200 C 120 40, 420 -10, 585 70" stroke="#EE7A1B" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12" />
+          <g transform="translate(572 60) rotate(28)"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z" transform="rotate(90 12 12) translate(-12 -12) scale(1.3)" fill="#EE7A1B" /></g>
+        </svg>
+        <div class="board">
+          <div class="board-top">
+            <h2 class="board-title"><Icon name="jet" size={18} fill="#F6B70E" />TOUR PACKAGES</h2>
+            <p class="board-gate">VISHVYATRA · GATE VY</p>
+          </div>
+          <div class="board-grid" data-board>
+            <div class="board-head" aria-hidden="true"><span>DESTINATION</span><span>REGION</span><span>STATUS</span></div>
+            <ul class="board-list">
+              {board.map((row, i) => (
+                <li>
+                  <a class:list={['board-row', { on: i === 0 }]} href={row.href} aria-label={`${row.name.charAt(0) + row.name.slice(1).toLowerCase()}, ${row.region.toLowerCase()}: ${row.tours} tour packages`}>
+                    <span class="flaps" aria-hidden="true">{row.chars.map((ch) => <span class="flap">{ch}</span>)}</span>
+                    <span class="board-region" aria-hidden="true">{row.region}</span>
+                    <span class="board-status" aria-hidden="true" data-idle={row.status}>{i === 0 ? 'BOARDING' : row.status}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <p class="board-foot">Don’t see your place on the board? <a href="#enquire">Tell us where you’re headed.</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-band" aria-hidden="true">
+    <div class="ticker">
+      {[...ticker, ...ticker].map((t) => (
+        <span>{t}<Icon name="jet" size={20} fill="#EE7A1B" rotate={90} /></span>
+      ))}
+    </div>
+  </div>
+
+  <!-- FIVE DESKS -->
+  <section class="section desks" id="desks" aria-labelledby="desks-title">
+    <div class="wrap stack" style="gap:52px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Top most services</p>
+          <h2 class="h2 reveal" id="desks-title" style="max-width:640px;--d:60ms">Five desks. <span class="tint">One front door.</span></h2>
+        </div>
+        <p class="lede reveal" style="--d:120ms">Whether it’s a holiday, an event or the paperwork around it, it all starts with one enquiry.</p>
+      </div>
+      <ul class="desk-grid" role="list" style="list-style:none;margin:0;padding:0">
+        {desks.map((d, i) => (
+          <li class="reveal" style={`--d:${i * 70}ms`}>
+            <a class="desk" href="#enquire" data-need={d.need} data-topic={d.title} style="height:100%">
+              <span class="desk-band"><span>DESK</span><span>{d.no}</span></span>
+              <span class="desk-body">
+                <span class="desk-icon"><Icon name={d.icon} size={28} stroke="#136F82" width={1.8} /></span>
+                <span class="desk-title">{d.title}</span>
+                <span class="desk-line">{d.line}</span>
+                <span class="desk-go">Enquire →</span>
+              </span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- ABOUT + MISSION & VISION -->
+  <section class="section about" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="about-top">
+        <div class="seal-wrap reveal">
+          <div class="seal">
+            <svg class="seal-ring" viewBox="0 0 300 300" aria-hidden="true">
+              <defs><path id="ring" d="M150 150 m-122 0 a122 122 0 1 1 244 0 a122 122 0 1 1 -244 0" /></defs>
+              <text font-family="JetBrains Mono, monospace" font-size="15" font-weight="700" letter-spacing="5" fill="#136F82"><textPath href="#ring">TRAVEL THE WORLD WITH US · VISHVYATRA HOLIDAYS · </textPath></text>
+            </svg>
+            <div class="seal-core">
+              <span class="n">{site.experience}</span>
+              <span class="t">YEARS OF</span>
+              <span class="t">EXPERIENCE</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-copy">
+          <p class="kicker reveal">Welcome to VishvYatra Holidays</p>
+          <h2 class="h2 reveal" id="about-title" style="--d:60ms">A travel desk that does more than book tickets.</h2>
+          <p class="reveal" style="--d:120ms">Our team brings {site.experience} years of travel experience to every trip, event and journey we plan. We’re a young, dynamic team that works round the clock, so whatever the reason for travelling, someone is on it. We specialise in:</p>
+          <ul class="chips reveal" style="--d:180ms">{specialties.map((s) => <li>{s}</li>)}</ul>
+          <a class="text-link reveal" href="/ceo-managing-director-message/" style="align-self:flex-start">Read the Managing Director’s message <span class="arr">→</span></a>
+        </div>
+      </div>
+
+      <div class="mv">
+        <article class="mission reveal">
+          <svg class="deco" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#F6B70E" stroke-width="0.6" opacity="0.35"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>
+          <p class="kicker">Our mission</p>
+          <p class="mv-statement">To make travel simple, memorable and hassle-free.</p>
+          <p>We deliver professional travel solutions, from customised holidays, visa assistance and passport services to hotel bookings, cruises and tourism experiences, with trust, transparency and customer satisfaction.</p>
+        </article>
+        <article class="vision reveal" style="--d:90ms">
+          <svg class="deco" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#1B2F5E" stroke-width="0.6" opacity="0.25"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
+          <p class="kicker">Our vision</p>
+          <p class="mv-statement">To be the most trusted, customer-focused travel company.</p>
+          <p>Creating unforgettable travel experiences and connecting people to destinations worldwide through excellence, reliability and personalised service.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE VALUES -->
+  <section class="section" id="values" aria-labelledby="values-title">
+    <div class="wrap stack" style="gap:56px">
+      <div class="stack" style="gap:14px">
+        <p class="kicker reveal">Our core values</p>
+        <h2 class="h2 reveal" id="values-title" style="max-width:700px;--d:60ms">Six stamps in every passport we handle.</h2>
+      </div>
+      <ul class="values-grid">
+        {values.map((v, i) => (
+          <li class="value reveal" style={`--d:${(i % 3) * 80}ms`}>
+            <span class:list={['stamp', v.stamp]} aria-hidden="true"><span class="s1">★ VALUE ★</span><span class="s2">{v.no}</span></span>
+            <div>
+              <h3>{v.title}</h3>
+              <p>{v.line}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services" aria-labelledby="services-title">
+    <div class="wrap stack" style="gap:52px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Our services</p>
+          <h2 class="h2 reveal" id="services-title" style="max-width:640px;--d:60ms">Everything around the trip, sorted.</h2>
+        </div>
+        <p class="lede reveal" style="--d:120ms">From a conference for two hundred to a single forex top-up, it goes through the same team.</p>
+      </div>
+      <ul class="svc-grid" style="list-style:none;margin:0;padding:0">
+        {services.map((s, i) => (
+          <li class="reveal" style={`--d:${(i % 4) * 70}ms`}>
+            <a class="svc" href={s.href} style="height:100%">
+              <span class="svc-top"><Icon name={s.icon} size={34} stroke="#F6B70E" width={1.7} /><span class="svc-no">{s.no}</span></span>
+              <span class="svc-title">{s.title}</span>
+              <span class="svc-line">{s.line}</span>
+              <span class="svc-more">Learn more →</span>
+            </a>
+          </li>
+        ))}
+        <li class="reveal" style="--d:210ms">
+          <a class="btn-go svc-ask" href="#enquire" style="height:100%;display:flex">
+            <span class="mono">SOMETHING ELSE?</span>
+            <span class="display">Ask us. Chances are we already do it.</span>
+            <span>Enquiry Now →</span>
+          </a>
+        </li>
+      </ul>
+      <ul class="also">
+        <li class="also-label">ALSO ON THE LIST</li>
+        {moreServices.map((m) => <li><a href={m.href}>{m.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+
+  <!-- TRENDING: BOARDING PASSES -->
+  <section class="section trending" id="trending" aria-labelledby="trending-title">
+    <div class="wrap stack" style="gap:48px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Now boarding</p>
+          <h2 class="h2 reveal" id="trending-title" style="max-width:720px;--d:60ms">Top trending international tour packages</h2>
+        </div>
+        <a class="text-link reveal" href="/international-tours/">All {counts.international} international tours <span class="arr">→</span></a>
+      </div>
+      <ul class="pass-grid">
+        {passes.map((p, i) => (
+          <li class="reveal" style={`--d:${(i % 2) * 90}ms`}>
+            <article class="pass">
+              <div class="pass-main">
+                <div class:list={['pass-band', p.band]}><span>BOARDING PASS</span><span>{p.country}</span></div>
+                <div class="pass-photo">
+                  <Image src={p.img} alt={p.alt} widths={[400, 700, 1000]} sizes="(max-width: 760px) 100vw, 560px" loading="lazy" />
+                </div>
+                <div class="pass-body">
+                  <div class="route" aria-hidden="true">
+                    <div><span class="code">MAA</span><span class="city">Chennai</span></div>
+                    <div class="route-line"><i></i><Icon name="jet" size={22} fill="#EE7A1B" rotate={90} /><i></i></div>
+                    <div class="to"><span class="code">{p.code}</span><span class="city">{p.city}</span></div>
+                  </div>
+                  <div class="stack" style="gap:4px">
+                    <h3><a href={p.href}>{p.title}</a></h3>
+                    {p.places && <p class="pass-places">{p.places}</p>}
+                  </div>
+                </div>
+              </div>
+              <div class="pass-stub">
+                <div><span class="stub-k">PACKAGES</span><span class="stub-v">{p.tours} tours</span></div>
+                <div><span class="stub-k">DURATION</span><span class="stub-v">{p.days}</span></div>
+                <div class="barcode" aria-hidden="true"></div>
+                <a class="btn-go" href="#enquire" data-need="International Tours" data-topic={p.title} aria-label={`Enquire about ${p.title}`}>Enquire</a>
+              </div>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- TRIP THEMES: LUGGAGE TAGS -->
+  <section class="section" id="trips" aria-labelledby="trips-title">
+    <div class="wrap stack" style="gap:56px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Other core services</p>
+          <h2 class="h2 reveal" id="trips-title" style="max-width:640px;--d:60ms">Every trip has a reason. <span class="tint">Pick yours.</span></h2>
+        </div>
+        <p class="lede reveal" style="--d:120ms">Tell us what the trip is for, and we’ll shape the route, pace and stays around it.</p>
+      </div>
+      <ul class="tag-grid">
+        {tags.map((t, i) => (
+          <li class="reveal" style={`--d:${i * 70}ms`}>
+            <a class:list={['tag', t.cls]} href={t.href}>
+              <span class="tag-hole" aria-hidden="true"></span>
+              <span class="tag-k">TAG {t.no}</span>
+              <span class="tag-title">{t.title}</span>
+              <span class="tag-photo"><Image src={t.img} alt={t.alt} widths={[300, 600]} sizes="(max-width: 760px) 90vw, 240px" loading="lazy" /></span>
+              <span class="tag-sub">{t.line}</span>
+              <span class="tag-go">Plan this →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- DOMESTIC + INTERNATIONAL TOURS -->
+  <section class="section tours" id="tours" aria-labelledby="tours-title">
+    <Globe class="tours-globe" stroke="#8FD3DC" />
+    <div class="wrap stack" style="gap:56px;position:relative">
+      <div class="stack" style="gap:14px">
+        <p class="kicker reveal">Tour packages</p>
+        <h2 class="h2 reveal" id="tours-title" style="max-width:760px;--d:60ms">Pick a direction. Every compass point is covered.</h2>
+      </div>
+      <div class="tours-cols">
+        <div class="tours-col reveal">
+          <div class="tours-col-head"><h3>Domestic tours</h3><span>{counts.domestic} TOURS · INDIA</span></div>
+          <div class="compass-grid">
+            <span></span>
+            <a class="compass" href={nav.domestic[1].href}><span class="pt">N</span><span class="nm">North India</span></a>
+            <span></span>
+            <a class="compass" href={nav.domestic[3].href}><span class="pt">W</span><span class="nm">West India</span></a>
+            <div class="compass-core" aria-hidden="true">INDIA</div>
+            <a class="compass" href={nav.domestic[2].href}><span class="pt">E</span><span class="nm">East India</span></a>
+            <span></span>
+            <a class="compass" href={nav.domestic[0].href}><span class="pt">S</span><span class="nm">South India</span></a>
+            <span></span>
+          </div>
+          <p class="tours-note">Kerala backwaters, Kashmir valleys, Rajasthan forts and the Northeast, by region. <a href="/domestic-tours/" style="color:#F6B70E;font-weight:600">All domestic tours</a></p>
+        </div>
+        <div class="tours-col reveal" style="--d:90ms;flex-basis:440px;gap:10px">
+          <div class="tours-col-head" style="padding-bottom:8px"><h3>International tours</h3><span>{counts.international} TOURS · 7 REGIONS</span></div>
+          <ul class="region-list">
+            {regions.map((r) => (
+              <li><a class="region" href={r.href}><span><span class="no">{r.no}</span>{r.label}</span><Icon name="diag" size={22} /></a></li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="wrap why-wrap">
+      <div class="why-intro">
+        <p class="kicker reveal">Why choose us</p>
+        <h2 class="h2 reveal" id="why-title" style="--d:60ms">Why choose VishvYatra Holidays?</h2>
+        <p class="reveal" style="--d:120ms">Eleven things we tick off before you ever leave home.</p>
+        <div class="why-note reveal" style="--d:180ms">
+          <Icon name="checkbox" size={40} stroke="#C25A0C" width={1.8} />
+          <p><strong>Your checklist, done.</strong> Ask for a quote and see it for yourself.</p>
+        </div>
+        <a class="btn-go reveal" href="#enquire" style="align-self:flex-start;padding:16px 26px;font-size:16px;min-height:52px;--d:240ms">Get a Quote →</a>
+      </div>
+      <ul class="why-list">
+        {why.map((w, i) => (
+          <li class="why reveal" style={`--d:${(i % 2) * 60}ms`}>
+            <span class="tick"><Icon name="check" size={18} stroke="#1B2F5E" width={3} /></span>
+            <div>
+              <span class="no">{w.no}</span>
+              <span class="t">{w.title}</span>
+              <span class="l">{w.line}</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap stack" style="gap:48px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Our holidays</p>
+          <h2 class="h2 reveal" id="gallery-title" style="max-width:640px;--d:60ms">Six ways to spend a holiday.</h2>
+        </div>
+        <a class="text-link reveal" href="/gallery/">Open the full gallery <span class="arr">→</span></a>
+      </div>
+      <ul class="masonry">
+        {gallery.map((g, i) => (
+          <li class:list={['tile', g.h, 'reveal']} style={`--d:${(i % 3) * 80}ms`}>
+            <Image src={g.img} alt={g.alt} widths={[400, 600]} sizes="(max-width: 760px) 100vw, 410px" loading="lazy" />
+            <span class="k">{g.k}</span>
+            <span class="t">{g.t}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- CUSTOMER TALKS -->
+  <section class="section reviews" id="customer-talks" aria-labelledby="reviews-title">
+    <div class="wrap stack" style="gap:56px">
+      <div class="sec-head">
+        <div>
+          <p class="kicker reveal">Customer talks</p>
+          <h2 class="h2 reveal" id="reviews-title" style="max-width:640px;--d:60ms">Postcards from our travellers</h2>
+        </div>
+        <a class="outline-btn reveal" href={mapsReviews} rel="noopener" target="_blank">Read all reviews on Google →</a>
+      </div>
+      <ul class="cards">
+        {reviews.map((r, i) => (
+          <li class="reveal" style={`--d:${i * 90}ms`}>
+            <figure class="postcard">
+              <div class="pc-top">
+                <span class="pc-trip">{r.trip}</span>
+                <span class="pc-stamp" aria-hidden="true"><span><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#F6B70E" stroke-width="1.4"><circle cx="12" cy="12" r="9" /><ellipse cx="12" cy="12" rx="9" ry="3.4" /><ellipse cx="12" cy="12" rx="3.4" ry="9" /></svg></span></span>
+              </div>
+              <blockquote><p>“{r.quote}”</p></blockquote>
+              <figcaption><strong>{r.name}</strong> · Google review</figcaption>
+            </figure>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <Enquiry />
+</Base>

@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+---
+<Base title={`Page not found | ${site.name}`} description="This page has moved or no longer exists.">
+  <PageHero title="This page took a different flight" kicker="Error 404" lede="The page you wanted has moved or no longer exists. Try one of these, or tell us what you were looking for." crumbs={[{ label: 'Home', href: '/' }]} crumbLabel="Not found" code="404" city="Not found">
+    <Fragment slot="actions">
+      <a class="btn-go" href="/international-tours/">International tours <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href="/domestic-tours/">Domestic tours</a>
+      <a class="ghost" href="/contact-us/">Contact us</a>
+    </Fragment>
+  </PageHero>
+</Base>

@@ -1,0 +1,20 @@
+---
+// Breadcrumb trail + BreadcrumbList structured data. The last crumb is the current page.
+import { site } from '../data/site';
+interface Props { items: { label: string; href: string }[]; current: string }
+const { items, current } = Astro.props;
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [...items, { label: current, href: Astro.url.pathname }].map((c, i) => ({
+    '@type': 'ListItem', position: i + 1, name: c.label, item: new URL(c.href, site.url).href,
+  })),
+};
+---
+<nav class="crumbs" aria-label="Breadcrumb">
+  <ol>
+    {items.map((c) => <li><a href={c.href}>{c.label}</a></li>)}
+    <li aria-current="page">{current}</li>
+  </ol>
+</nav>
+<script type="application/ld+json" set:html={JSON.stringify(ld)} />

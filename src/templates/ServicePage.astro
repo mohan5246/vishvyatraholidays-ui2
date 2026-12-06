@@ -1,0 +1,114 @@
+---
+// A service, side-line or trip-theme page. Copy lives in src/data/services.ts.
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import TourCard from '../components/TourCard.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { type Service, services } from '../data/services';
+import { pic, photo } from '../data/media';
+import { themeTours, isDomestic } from '../data/catalog';
+
+interface Props { service: Service }
+const { service: s } = Astro.props;
+const hero = s.media && s.hero ? pic(s.media, s.hero) : s.photo ? photo(s.photo) : null;
+const strip = (s.strip ?? []).map(([n, cap]) => ({ img: pic(s.media!, n), cap })).filter((x) => x.img);
+const others = services.filter((o) => o.kind === s.kind && o.slug !== s.slug);
+const crumbs = [{ label: 'Home', href: '/' }, ...(s.kind === 'theme' ? [{ label: 'International Tours', href: '/international-tours/' }] : [{ label: 'Services', href: '/services/' }])];
+const all = s.kind === 'theme' ? themeTours(s.slug) : [];
+// Themes: mix domestic and international so both show near the top.
+const dom = all.filter((t) => isDomestic(t.slug));
+const intl = all.filter((t) => !isDomestic(t.slug));
+const picks = [] as typeof all;
+for (let i = 0; picks.length < Math.min(12, all.length); i++) {
+  if (dom[i]) picks.push(dom[i]);
+  if (intl[i] && picks.length < 12) picks.push(intl[i]);
+}
+---
+<Base title={`${s.title} | ${site.name}`} description={s.meta} current={s.kind === 'theme' ? 'international' : 'services'}>
+  <PageHero
+    title={s.title}
+    kicker={s.kicker}
+    lede={s.lede}
+    crumbs={crumbs}
+    image={hero}
+    alt={s.title}
+    band={s.short.toUpperCase()}
+    code="VYH"
+    city="Your trip"
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href="#enquire" data-need={s.need} data-topic={s.title}>{s.kind === 'theme' ? 'Plan my trip' : 'Enquire now'} <Icon name="arrow" size={18} width={2.2} /></a>
+      <a class="ghost" href={`tel:${site.phone.tel}`}><Icon name="phone" size={18} />{site.phone.display}</a>
+    </Fragment>
+  </PageHero>
+
+  <section class="section" aria-labelledby="about-title">
+    <div class="wrap svc-intro">
+      <div class="prose">
+        <h2 class="sr-only" id="about-title">About {s.short}</h2>
+        {s.intro.map((p, i) => <p class={i === 0 ? 'lead' : undefined}>{p}</p>)}
+      </div>
+      <aside class="side-note" aria-label={s.kind === 'theme' ? 'Other trip ideas' : 'Other services'}>
+        <p class="kicker" style="margin:0 0 10px">{s.kind === 'theme' ? 'Other trip ideas' : s.kind === 'side' ? 'Also from us' : 'Other services'}</p>
+        <ul class="tags-plain">
+          {others.map((o) => <li><a href={`/${o.slug}/`}>{o.short}</a></li>)}
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section mist" aria-labelledby="offer-title">
+    <div class="wrap stack" style="gap:28px">
+      <h2 class="h2" id="offer-title">{s.offersTitle}</h2>
+      <ul class="offer-list">
+        {s.offers.map((o) => (
+          <li><span class="tick" aria-hidden="true"><Icon name="check" size={16} stroke="#fff" width={2.6} /></span><span><span class="t">{o.t}</span><span class="l">{o.l}</span></span></li>
+        ))}
+      </ul>
+      {s.extra && (
+        <div class="stack" style="gap:14px;margin-top:16px">
+          <h3 class="h3" style="margin:0">{s.extra.title}</h3>
+          <ul class="tags-plain on-white">{s.extra.items.map((x) => <li>{x}</li>)}</ul>
+        </div>
+      )}
+    </div>
+  </section>
+
+  {strip.length > 0 && (
+    <section class="section" aria-labelledby="strip-title">
+      <div class="wrap stack" style="gap:28px">
+        <h2 class="h2" id="strip-title">{s.stripTitle ?? 'In pictures'}</h2>
+        <ul class="photo-strip">
+          {strip.map((x) => (
+            <li><figure><img src={x.img!.src} width={x.img!.w} height={x.img!.h} alt={`${s.short}: ${x.cap}`} loading="lazy" decoding="async" /><figcaption>{x.cap}</figcaption></figure></li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  {s.steps && (
+    <section class={`section${strip.length ? ' mist' : ''}`} aria-labelledby="steps-title">
+      <div class="wrap stack" style="gap:28px">
+        <h2 class="h2" id="steps-title">How it works</h2>
+        <ol class="steps">{s.steps.map((p) => <li><span class="t">{p.t}</span><span class="l">{p.l}</span></li>)}</ol>
+      </div>
+    </section>
+  )}
+
+  {picks.length > 0 && (
+    <section class="section" aria-labelledby="theme-tours">
+      <div class="wrap stack" style="gap:32px">
+        <div class="sec-head">
+          <div><p class="kicker">Price on request</p><h2 class="h2" id="theme-tours">{s.short} trips to start from</h2></div>
+          <p class="lede">{all.length} itineraries fit this theme. These are a few; ask us for the rest.</p>
+        </div>
+        <ul class="tgrid">{picks.map((t) => <li><TourCard tour={t} /></li>)}</ul>
+      </div>
+    </section>
+  )}
+
+  <Enquiry title={s.kind === 'theme' ? `Plan your ${s.short.toLowerCase()} trip` : `Ask us about ${s.short}`} need={s.need} topic={s.title} />
+</Base>

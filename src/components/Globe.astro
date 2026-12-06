@@ -1,0 +1,13 @@
+---
+// Wire-frame globe used as a faint background motif (from the friend's design).
+interface Props { class?: string; stroke?: string }
+const { class: cls, stroke = '#1E8FA6' } = Astro.props;
+---
+<svg class={cls} aria-hidden="true" viewBox="0 0 200 200" fill="none" stroke={stroke} stroke-width="0.6">
+  <circle cx="100" cy="100" r="96" />
+  <ellipse cx="100" cy="100" rx="96" ry="34" />
+  <ellipse cx="100" cy="100" rx="96" ry="66" />
+  <ellipse cx="100" cy="100" rx="34" ry="96" />
+  <ellipse cx="100" cy="100" rx="66" ry="96" />
+  <path d="M4 100h192M100 4v192" />
+</svg>

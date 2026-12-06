@@ -1,0 +1,85 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { pic } from '../data/media';
+import { counts } from '../data/catalog';
+
+const people = [
+  { n: 'Mathivanan Mani', r: 'Founder', img: pic('about-us', 'founder') },
+  { n: 'Mani Kannan & Pokkilai Mani', r: 'Chairman', img: pic('about-us', 'chairmen') },
+  { n: 'Manohar Mani', r: 'CEO & Managing Director', img: pic('about-us', 'ceo') },
+];
+const specialties = ['MICE', 'Trade fairs', 'Destination weddings', 'Tailor-made tours', 'Domestic tours', 'International tours', 'Family tours', 'Pilgrimage tours', 'Adventure tours', 'Cruise packages', 'Visa services', 'Transport', 'Industrial visits', 'Educational tours', 'Day excursions', 'Birthday parties', 'Honeymoons', 'Friends’ get-togethers', 'Association meets'];
+---
+<Base title={`About Us | ${site.name}, Puducherry`} description={`${site.name} is a travel company registered in Puducherry on 9 February 2020, with branches in Chennai and Tiruvannamalai: holidays, MICE, visas, flights, hotels and transport.`} current="profile">
+  <PageHero
+    title="About VishvYatra Holidays"
+    kicker="Who we are"
+    lede="A Puducherry travel company that plans holidays, group trips, events and the paperwork around them, for families, schools and companies across Tamil Nadu, Puducherry and Kerala."
+    crumbs={[{ label: 'Home', href: '/' }]}
+    crumbLabel="About Us"
+    image={pic('about-us', 'tours-1')}
+    alt="Travellers on a VishvYatra tour"
+    band="SINCE 2020"
+    code="PNY"
+    city="Puducherry"
+    facts={[{ k: 'Registered', v: '9 Feb 2020' }, { k: 'Itineraries', v: `${counts.total}+` }, { k: 'Offices', v: '3' }]}
+  />
+
+  <section class="section" aria-labelledby="story-title">
+    <div class="wrap svc-intro">
+      <div class="prose">
+        <h2 class="h2" id="story-title">One team for the whole trip</h2>
+        <p class="lead">VishvYatra Holidays was registered in Puducherry on 9 February 2020, with the head office on M.G. Road, Muthialpet, and branches in Chennai and Tiruvannamalai.</p>
+        <p>Our founders came from years in the travel trade. The company was built on a simple idea: one team should be able to handle everything a trip needs, from the visa and the flight to the hotel, the coach and the person who answers the phone at midnight.</p>
+        <p>Today we plan domestic and international holidays, MICE and corporate events, destination weddings, school and college tours, pilgrimages, and the visas, tickets, hotels and transport that go with them. A young team works round the clock so that a question on tour gets an answer while you are still on tour.</p>
+      </div>
+      <figure class="feature-photo" style="margin:0">
+        {pic('about-us', 'values') && <img src={pic('about-us', 'values')!.src} width={pic('about-us', 'values')!.w} height={pic('about-us', 'values')!.h} alt="The VishvYatra values: trust, transparency and customer commitment" loading="lazy" />}
+      </figure>
+    </div>
+  </section>
+
+  <section class="section mist" aria-labelledby="people-title">
+    <div class="wrap stack" style="gap:32px">
+      <div class="sec-head"><div><p class="kicker">Leadership</p><h2 class="h2" id="people-title">The people behind it</h2></div>
+        <a class="btn-link" href="/ceo-managing-director-message/">Read the Managing Director’s message <Icon name="arrow" size={16} width={2.2} /></a></div>
+      <ul class="people">
+        {people.map((p) => (
+          <li><figure class="person">{p.img && <img src={p.img.src} width={p.img.w} height={p.img.h} alt={`${p.n}, ${p.r}`} loading="lazy" />}<figcaption><span class="n">{p.n}</span><span class="r">{p.r}</span></figcaption></figure></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="mv-title">
+    <div class="wrap stack" style="gap:32px">
+      <h2 class="h2" id="mv-title">What we work towards</h2>
+      <div class="mv">
+        <article class="mission">
+          <p class="kicker">Our mission</p>
+          <p class="mv-statement">To make travel simple, memorable and hassle-free.</p>
+          <p>We deliver professional travel solutions, from customised holidays, visa assistance and passport services to hotel bookings, cruises and tourism experiences, with trust, transparency and customer satisfaction.</p>
+        </article>
+        <article class="vision">
+          <p class="kicker">Our vision</p>
+          <p class="mv-statement">To be the most trusted, customer-focused travel company.</p>
+          <p>Creating unforgettable travel experiences and connecting people to destinations worldwide through excellence, reliability and personalised service.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mist" aria-labelledby="spec-title">
+    <div class="wrap stack" style="gap:24px">
+      <h2 class="h2" id="spec-title">What we are trusted with</h2>
+      <ul class="tags-plain on-white">{specialties.map((s) => <li>{s}</li>)}</ul>
+      <p><a class="btn-link" href="/services/">See every service <Icon name="arrow" size={16} width={2.2} /></a></p>
+    </div>
+  </section>
+
+  <Enquiry title="Tell us where you want to go" topic="About page" />
+</Base>

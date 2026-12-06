@@ -1,0 +1,61 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/brand/logo.png';
+import { site } from '../data/site';
+
+const quick = [
+  { label: 'Home', href: '/' },
+  { label: 'About Us', href: '/about-us/' },
+  { label: 'Services', href: '/services/' },
+  { label: 'Domestic Tours', href: '/domestic-tours/' },
+  { label: 'International Tours', href: '/international-tours/' },
+  { label: 'Gallery', href: '/gallery/' },
+  { label: 'Contact Us', href: '/contact-us/' },
+];
+const services = [
+  { label: 'MICE', href: '/mice/' },
+  { label: 'Trade Fairs', href: '/trade-fair/' },
+  { label: 'International Tours', href: '/international-tours/' },
+  { label: 'Domestic Tours', href: '/domestic-tours/' },
+  { label: 'Destination Wedding', href: '/destination-wedding/' },
+  { label: 'Cruise Packages', href: '/cruise-packages/' },
+  { label: 'Family Tours', href: '/family-tours/' },
+  { label: 'Adventure Tours', href: '/adventure-tours/' },
+  { label: 'Educational Tours', href: '/educational-tours/' },
+  { label: 'Air Tickets', href: '/air-ticketing/' },
+  { label: 'Visa Services', href: '/visa-services/' },
+  { label: 'Passport Services', href: '/passport-services/' },
+  { label: 'Forex', href: '/forex-trading-services/' },
+  { label: 'Transport', href: '/transport/' },
+];
+const year = new Date().getFullYear();
+---
+<footer class="foot">
+  <div class="wrap stack" style="gap:52px">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <div class="foot-logo"><Image src={logo} alt="VishvYatra Holidays" width={164} height={52} densities={[1, 2]} /></div>
+        <p>{site.office.lines.join(', ')}. {site.office.landmark}.</p>
+        <p>
+          <a href={`tel:${site.phone.tel}`}>{site.phone.display}</a><br />
+          <a href={`tel:${site.landline.tel}`}>{site.landline.display}</a><br />
+          <a href={`mailto:${site.email}`}>{site.email}</a>
+        </p>
+        <div class="foot-social">{site.social.map((s) => <a href={s.href} rel="noopener" target="_blank">{s.label}</a>)}</div>
+      </div>
+      <nav class="foot-col" aria-labelledby="f-quick" style="flex:0 1 180px">
+        <h2 id="f-quick">Quick links</h2>
+        <ul>{quick.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
+      <nav class="foot-col svc-col" aria-labelledby="f-svc">
+        <h2 id="f-svc">Our services</h2>
+        <ul>{services.map((l) => <li><a href={l.href}>{l.label}</a></li>)}</ul>
+      </nav>
+    </div>
+    <div class="foot-bottom">
+      <span>© {year} VishvYatra Holidays. All rights reserved.</span>
+      <span>Designed by <a href="https://www.nithiyaatechnologies.com" rel="noopener">Nithiyaa Technologies NTX</a></span>
+      <span class="mono">TRAVEL THE WORLD WITH US</span>
+    </div>
+  </div>
+</footer>

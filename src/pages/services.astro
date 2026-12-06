@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+import { coreServices, sideLines, themes } from '../data/services';
+import { photo } from '../data/media';
+const groups = [
+  { id: 'travel', title: 'Travel and events', kicker: 'Core services', list: coreServices },
+  { id: 'themes', title: 'Trip themes', kicker: 'Holidays by kind', list: themes },
+  { id: 'more', title: 'Also from us', kicker: 'Other services', list: sideLines },
+];
+---
+<Base title={`Services | ${site.name}`} description="Every VishvYatra Holidays service: MICE and events, trade fairs, destination weddings, transport, visas, passports, flights, hotels, forex, tailor-made and luxury tours, travel insurance." current="services">
+  <PageHero
+    title="Everything a trip needs"
+    kicker="Services"
+    lede="Holidays, events and the paperwork around them, handled by one team in Puducherry. Pick a service, or just tell us what you are planning."
+    crumbs={[{ label: 'Home', href: '/' }]}
+    crumbLabel="Services"
+    image={photo('trip-beach-group')}
+    alt="A VishvYatra group on a beach"
+    band="SERVICES"
+    code="VYH"
+    city="Any trip"
+  />
+  {groups.map((g, gi) => (
+    <section class={`section${gi % 2 ? ' mist' : ''}`} aria-labelledby={`g-${g.id}`}>
+      <div class="wrap stack" style="gap:28px">
+        <div class="sec-head"><div><p class="kicker">{g.kicker}</p><h2 class="h2" id={`g-${g.id}`}>{g.title}</h2></div></div>
+        <ul class="svc-index">
+          {g.list.map((s) => (
+            <li>
+              <a class="contact-card svc-card" href={`/${s.slug}/`}>
+                <span class="svc-ic"><Icon name={s.icon} size={26} stroke="#136F82" width={1.8} /></span>
+                <h3>{s.short}</h3>
+                <p>{s.lede}</p>
+                <span class="btn-link">Read more <Icon name="arrow" size={16} width={2.2} /></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+  <Enquiry topic="Services page" />
+</Base>

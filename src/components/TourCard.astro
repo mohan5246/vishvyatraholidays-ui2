@@ -1,0 +1,28 @@
+---
+// A tour as a small boarding pass: country band, photo, title, duration and places.
+import type { Tour } from '../data/catalog';
+import { duration, listingOf, placeName, codeOf } from '../data/catalog';
+interface Props { tour: Tour; band?: string }
+const { tour: t, band } = Astro.props;
+const home = listingOf(t.slug);
+const where = band ?? (home ? placeName(home) : 'Holiday');
+const url = `/${t.slug}/`;
+const stops = t.places.filter((p) => p.toLowerCase() !== where.toLowerCase() && p.toLowerCase() !== 'india');
+---
+<article class="tcard">
+  <div class="tcard-band"><span>{where.toUpperCase()}</span><span>{codeOf(t.slug)}</span></div>
+  <a class="tcard-photo" href={url} tabindex="-1" aria-hidden="true">
+    {t.card
+      ? <img src={t.card.src} width={t.card.w} height={t.card.h} alt="" loading="lazy" decoding="async" />
+      : <span class="tcard-nophoto">{where}</span>}
+  </a>
+  <div class="tcard-body">
+    <h3><a href={url}>{t.title}</a></h3>
+    <p class="tcard-dur">{duration(t)}</p>
+    {stops.length > 0 && <p class="tcard-places">{stops.slice(0, 5).join(' · ')}</p>}
+  </div>
+  <div class="tcard-foot">
+    <span>Price on request</span>
+    <a class="tcard-go" href={url}>View itinerary →</a>
+  </div>
+</article>

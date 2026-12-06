@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Enquiry from '../components/Enquiry.astro';
+import Icon from '../components/Icon.astro';
+import { site, branchPages } from '../data/site';
+import { pics, photo } from '../data/media';
+const trips = pics('gallery').slice(0, 4);
+const map = '311+M.G.+Road+Muthialpet+Puducherry+605003';
+const branches = branchPages.filter((b) => b.listed);
+---
+<Base title={`Contact Us | ${site.name}, Puducherry`} description={`Call ${site.phone.display}, WhatsApp us or visit 311 M.G. Road, Muthialpet, Puducherry 605003. Branches in Chennai and Tiruvannamalai.`} current="contact">
+  <PageHero
+    title="Talk to us"
+    kicker="Contact"
+    lede="Call, WhatsApp, email or walk in. Tell us what you are planning and we reply the same day, usually within a few hours."
+    crumbs={[{ label: 'Home', href: '/' }]}
+    crumbLabel="Contact Us"
+    image={photo('trip-temple-group')}
+    alt="A VishvYatra group on tour"
+    code="PNY"
+    city="Puducherry"
+    from={{ code: 'YOU', city: 'Wherever you are' }}
+  >
+    <Fragment slot="actions">
+      <a class="btn-go" href={`tel:${site.phone.tel}`}><Icon name="phone" size={18} />{site.phone.display}</a>
+      <a class="ghost" href={site.whatsapp}><Icon name="chat" size={18} />WhatsApp</a>
+    </Fragment>
+  </PageHero>
+  <section class="section" aria-labelledby="office-title">
+    <div class="wrap stack" style="gap:28px">
+      <ul class="contact-grid">
+        <li><div class="contact-card" style="background:var(--mist)">
+          <p class="tag-k">Corporate office</p>
+          <h2 id="office-title">Puducherry</h2>
+          <p>{site.office.lines.join(', ')}<br />{site.office.landmark}</p>
+          <div class="links"><a href={`https://www.google.com/maps/search/?api=1&query=${map}`}>Get directions</a></div>
+        </div></li>
+        <li><div class="contact-card" style="background:var(--mist)">
+          <p class="tag-k">Phone and email</p>
+          <h2>Call or write</h2>
+          <p><a href={`tel:${site.phone.tel}`}><strong>{site.phone.display}</strong></a> (mobile and WhatsApp)<br /><a href={`tel:${site.landline.tel}`}>{site.landline.display}</a> (office)<br /><a href={`mailto:${site.email}`}>{site.email}</a></p>
+          <div class="links"><a href={site.whatsapp}>Chat on WhatsApp</a></div>
+        </div></li>
+        {branches.map((b) => (
+          <li><div class="contact-card" style="background:var(--mist)">
+            <p class="tag-k">Branch</p>
+            <h2>{b.city}</h2>
+            <p>{b.lines.join(', ')}</p>
+            <div class="links"><a href={`/${b.slug}/`}>Branch page</a></div>
+          </div></li>
+        ))}
+      </ul>
+      <iframe class="map-frame" title="Map of the VishvYatra Holidays office in Puducherry" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src={`https://www.google.com/maps?q=${map}&output=embed`}></iframe>
+      <h2 class="h3" style="margin:24px 0 0">From recent trips</h2>
+      <ul class="photo-strip">{trips.map((g, i) => <li><figure><img src={g.src} width={g.w} height={g.h} alt={`VishvYatra travellers, photo ${i + 1}`} loading="lazy" /></figure></li>)}</ul>
+      <p><a class="btn-link" href="/gallery/">See the gallery</a></p>
+      <ul class="tags-plain">{site.social.map((s) => <li><a href={s.href} rel="noopener">{s.label}</a></li>)}</ul>
+    </div>
+  </section>
+  <Enquiry title="Send us your enquiry" topic="Contact page" />
+</Base>
