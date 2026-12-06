@@ -181,7 +181,7 @@ export const services: Service[] = [
       { t: 'Appointment booking', l: 'PSK and POPSK slots in Puducherry, Chennai and nearby.' },
       { t: 'Police verification follow-up', l: 'We tell you what to expect and what to keep ready.' },
     ],
-    photo: 'trip-group-castle',
+    photo: 'trip-ship-deck',
   },
   {
     slug: 'air-ticketing', kind: 'service', title: 'Air Ticketing', short: 'Air Ticketing', icon: 'plane',
@@ -224,27 +224,7 @@ export const services: Service[] = [
       { t: 'Vegetarian and Jain food', l: 'Hotels that can serve what you eat, checked before booking.' },
       { t: 'International hotels', l: 'Matched to your visa itinerary and the sightseeing plan.' },
     ],
-    photo: 'trip-honeymoon-room',
-  },
-  {
-    slug: 'forex-trading-services', kind: 'service', title: 'Forex for Travel', short: 'Forex', icon: 'forex',
-    kicker: 'Currency and forex cards',
-    lede: 'Foreign currency and prepaid forex cards for your trip, arranged before you fly, with the amount planned against your itinerary.',
-    meta: 'Travel forex from Puducherry: foreign currency notes and prepaid forex cards for holidays, study and business travel, arranged through authorised dealers.',
-    need: 'Others',
-    confirm: 'The old Forex page described currency trading. Rewritten here as travel currency and forex cards; confirm with the client what they actually offer and through which authorised dealer.',
-    intro: [
-      'How much cash should you carry, and how much on a card? It depends on where you are going and what is already paid for. We work it out from your itinerary so you do not carry too much or run short.',
-      'Currency and forex cards are arranged through authorised money changers, at the rate of the day, with the documents the rules require.',
-    ],
-    offersTitle: 'What we arrange',
-    offers: [
-      { t: 'Foreign currency notes', l: 'US dollars, euros, pounds, dirhams, baht and more.' },
-      { t: 'Prepaid forex cards', l: 'Multi-currency cards that are safer than carrying cash.' },
-      { t: 'Students abroad', l: 'Forex for tuition, living costs and the first weeks abroad.' },
-      { t: 'Business travel', l: 'Currency for trade fairs and meetings abroad.' },
-    ],
-    media: 'forex-trading-services', hero: 'forex',
+    photo: 'holiday-maldives',
   },
   {
     slug: 'taylor-made-tours', kind: 'service', title: 'Tailor-Made Tours', short: 'Tailor-Made Tours', icon: 'checkbox',
@@ -266,7 +246,7 @@ export const services: Service[] = [
       { t: 'Add-ons', l: 'A temple visit, a cooking class, a show, a day at the beach.' },
     ],
     steps: tourSteps,
-    photo: 'trip-rocks',
+    photo: 'holiday-houseboat',
   },
   {
     slug: 'luxury-tours', kind: 'service', title: 'Luxury Tours', short: 'Luxury Tours', icon: 'star',
@@ -288,7 +268,7 @@ export const services: Service[] = [
       { t: 'Celebrations', l: 'Anniversaries and honeymoons with a little extra arranged.' },
     ],
     steps: tourSteps,
-    photo: 'trip-boat',
+    photo: 'holiday-swiss',
   },
   {
     slug: 'travel-insurance', kind: 'service', title: 'Travel Insurance', short: 'Travel Insurance', icon: 'checkbox',
@@ -309,88 +289,6 @@ export const services: Service[] = [
       { t: 'Senior citizens and students', l: 'Policies for older travellers and long stays abroad.' },
     ],
     media: 'insurance-investments', hero: 'travel-insurance',
-  },
-
-  // ---------------- Side lines (one page each) ----------------
-  {
-    slug: 'overseas-education', kind: 'side', title: 'Overseas Education', short: 'Overseas Education', icon: 'visa',
-    kicker: 'Study abroad guidance',
-    lede: 'Guidance for students who want to study abroad: choosing the country and course, applications, student visa and the journey there.',
-    meta: 'Study abroad guidance from Puducherry: MBBS, engineering and other courses in the UK, USA, Canada, Australia, Europe and Asia, with student visas and travel.',
-    need: 'Others',
-    confirm: 'Confirm the client still offers overseas education guidance, and which countries and courses to list.',
-    intro: [
-      'Studying abroad starts with the right country and course for your marks, budget and plans. We help students and parents compare options, prepare the application and get the student visa.',
-      'Because we are a travel company, the flights, forex and the first days in a new city are part of the same plan.',
-    ],
-    offersTitle: 'How we help',
-    offers: [
-      { t: 'Country and course choice', l: 'MBBS, engineering, management, nursing and more.' },
-      { t: 'Applications', l: 'Help with forms, documents and deadlines.' },
-      { t: 'Student visa', l: 'Financial documents, forms and appointments.' },
-      { t: 'Travel and forex', l: 'Student fares, extra baggage, forex cards and insurance.' },
-    ],
-    media: 'overseas-education', hero: 'vishvyatraholidays-study-abroad',
-    extra: { title: 'Countries students ask us about', items: ['Australia', 'Austria', 'Canada', 'China', 'Cyprus', 'Czech Republic', 'Denmark', 'Finland', 'France', 'Germany', 'Hungary', 'Ireland', 'Italy', 'Japan', 'Kazakhstan', 'Lithuania', 'Malaysia', 'Netherlands', 'New Zealand', 'Philippines', 'Poland', 'Singapore', 'Spain', 'Sweden', 'Switzerland', 'UAE', 'UK', 'USA', 'Vietnam'] },
-  },
-  {
-    slug: 'security-service', kind: 'side', title: 'Security Services', short: 'Security Service', icon: 'checkbox',
-    kicker: 'Manned security',
-    lede: 'Trained security staff for offices, residences, events and functions, arranged through our partner agency.',
-    meta: 'Security services in Puducherry: trained guards for offices, apartments, events and weddings, arranged by VishvYatra Holidays.',
-    need: 'Others',
-    confirm: 'The old Security Service page names "Arun Security Service". Confirm the partner and whether this service is still offered.',
-    intro: [
-      'Large events and functions need people at the gate as much as at the stage. We arrange trained security staff for events we manage and for clients who need guarding on its own.',
-    ],
-    offersTitle: 'Where we deploy',
-    offers: [
-      { t: 'Events and weddings', l: 'Crowd and entry management, VIP and stage security.' },
-      { t: 'Offices and shops', l: 'Day and night guards.' },
-      { t: 'Apartments and residences', l: 'Gate security and visitor logs.' },
-    ],
-    media: 'security-service', hero: 'security',
-  },
-  {
-    slug: 'packers-movers', kind: 'side', title: 'Packers & Movers', short: 'Packers & Movers', icon: 'car',
-    kicker: 'Home and office shifting',
-    lede: 'Packing, loading, transport and unpacking for home and office moves within the city and across states.',
-    meta: 'Packers and movers in Puducherry and Chennai: household and office shifting, packing, loading, transport and vehicle carriers.',
-    need: 'Others',
-    confirm: 'Confirm Packers & Movers is still offered and in which cities.',
-    intro: [
-      'Moving house is a trip for everything you own. We arrange packing with the right materials, a truck sized to the load and a team to unpack at the other end.',
-    ],
-    offersTitle: 'What we move',
-    offers: [
-      { t: 'Household shifting', l: 'Local and interstate moves, packed room by room.' },
-      { t: 'Office relocation', l: 'Furniture, files and equipment, moved over a weekend.' },
-      { t: 'Vehicle transport', l: 'Cars and two-wheelers carried safely.' },
-      { t: 'Storage', l: 'Short-term storage between homes, where available.' },
-    ],
-    media: 'packers-movers', hero: 'packersmovers',
-    strip: [['truck-1', 'Loading'], ['truck-2', 'Transport'], ['truck-3', 'Delivery']],
-  },
-  {
-    slug: 'insurance-investments', kind: 'side', title: 'Insurance & Investments', short: 'Insurance & Investments', icon: 'checkbox',
-    kicker: 'Insurance guidance',
-    lede: 'Health, life, motor, home and travel insurance, explained plainly and arranged with licensed insurers.',
-    meta: 'Insurance guidance in Puducherry: health, life, motor, home, fire and travel insurance arranged with licensed insurers.',
-    need: 'Others',
-    confirm: 'Confirm which insurers or licences this is offered through, and whether investments are still part of it.',
-    intro: [
-      'We help families and businesses pick the right cover and arrange it with licensed insurers. Travel insurance for our tour guests is the most common, but we can guide you on other policies too.',
-    ],
-    offersTitle: 'Types of cover',
-    offers: [
-      { t: 'Health insurance', l: 'For individuals, families and senior citizens.' },
-      { t: 'Life insurance', l: 'Term and savings plans.' },
-      { t: 'Motor insurance', l: 'Cars and two-wheelers.' },
-      { t: 'Home and fire insurance', l: 'For houses, shops and offices.' },
-      { t: 'Travel insurance', l: 'For trips in India and abroad.' },
-    ],
-    media: 'insurance-investments', hero: 'insurance',
-    strip: [['health-insure', 'Health'], ['motor-insurance', 'Motor'], ['life-insurance', 'Life'], ['fire-insurance', 'Fire']],
   },
 
   // ---------------- Trip themes ----------------
@@ -489,5 +387,4 @@ export const services: Service[] = [
 
 export const service = (slug: string) => services.find((s) => s.slug === slug);
 export const coreServices = services.filter((s) => s.kind === 'service');
-export const sideLines = services.filter((s) => s.kind === 'side');
 export const themes = services.filter((s) => s.kind === 'theme');

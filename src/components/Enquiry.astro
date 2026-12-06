@@ -55,7 +55,7 @@ const pageLabel = topic ? `${topic} (${Astro.url.pathname})` : Astro.url.pathnam
 
       <aside class="enq-aside" aria-label="Contact details">
         <div class="block">
-          <p class="kicker">Corporate office</p>
+          <p class="kicker">Our office</p>
           <p class="addr">{site.office.lines[0]},<br />{site.office.lines[1]}<br /><span class="muted">{site.office.landmark}</span></p>
         </div>
         <div class="block" style="gap:12px">
@@ -64,14 +64,6 @@ const pageLabel = topic ? `${topic} (${Astro.url.pathname})` : Astro.url.pathnam
           <a class="tel" href={`tel:${site.landline.tel}`} style="font-size:18px;font-weight:600">{site.landline.display}</a>
           <a class="mail" href={`mailto:${site.email}`}>{site.email}</a>
           <a class="wa-btn" href={site.whatsapp}><Icon name="chat" size={18} />Chat on WhatsApp</a>
-        </div>
-        <div class="block">
-          <p class="kicker">Branches</p>
-          <ul class="branches">
-            {site.branches.map((b) => (
-              <li><a href={b.href}><p class="c">{b.city}</p><p class="a">{b.address}</p></a></li>
-            ))}
-          </ul>
         </div>
       </aside>
     </div>

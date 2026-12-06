@@ -1,20 +1,17 @@
 ---
-// Every page at /<slug>/ that comes from data: tours, destination pages, services and branches.
+// Every page at /<slug>/ that comes from data: tours, destination pages and services.
 // Old WordPress URLs are kept as they were.
 import TourPage from '../templates/TourPage.astro';
 import ListingPage from '../templates/ListingPage.astro';
 import ServicePage from '../templates/ServicePage.astro';
-import BranchPage from '../templates/BranchPage.astro';
 import { tours, listings } from '../data/catalog';
 import { services } from '../data/services';
-import { branchPages } from '../data/site';
 
 export function getStaticPaths() {
   const paths = [
     ...tours.map((t) => ({ params: { slug: t.slug }, props: { kind: 'tour', data: t } })),
     ...Object.values(listings).map((l) => ({ params: { slug: l.slug }, props: { kind: 'listing', data: l } })),
     ...services.map((s) => ({ params: { slug: s.slug }, props: { kind: 'service', data: s } })),
-    ...branchPages.map((b) => ({ params: { slug: b.slug }, props: { kind: 'branch', data: b } })),
   ];
   const seen = new Set<string>();
   for (const p of paths) {
@@ -28,4 +25,3 @@ const { kind, data } = Astro.props as { kind: string; data: any };
 {kind === 'tour' && <TourPage tour={data} />}
 {kind === 'listing' && <ListingPage listing={data} />}
 {kind === 'service' && <ServicePage service={data} />}
-{kind === 'branch' && <BranchPage branch={data} />}

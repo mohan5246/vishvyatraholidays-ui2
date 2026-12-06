@@ -201,6 +201,8 @@
 .gwall { columns: 4 240px; column-gap: 16px; list-style: none; margin: 0; padding: 0; }
 .gwall li { break-inside: avoid; margin: 0 0 16px; }
 .gwall img { width: 100%; height: auto; border-radius: 12px; }
+.gwall.pair { columns: 2 280px; column-gap: 24px; }
+.gwall.pair img { border-radius: 16px; }
 
 /* ---------- Contact / branches ---------- */
 .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px; list-style: none; margin: 0; padding: 0; }

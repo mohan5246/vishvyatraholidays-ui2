@@ -11,7 +11,20 @@ export const redirects: Record<string, string> = {
   '/qr-code/': '/contact-us/',
   '/videos/': '/gallery/',
   '/author/vishvyatraholidaysadmin/': '/',
-  ...Object.fromEntries(study.map((c) => [`/study-in-${c}/`, '/overseas-education/'])),
+  // Services the client no longer offers (client answers, Dec 2026).
+  '/forex-trading-services/': '/services/',
+  '/security-service/': '/services/',
+  '/overseas-education/': '/services/',
+  '/packers-movers/': '/services/',
+  '/insurance-investments/': '/travel-insurance/',
+  ...Object.fromEntries(study.map((c) => [`/study-in-${c}/`, '/services/'])),
+  // No branch offices: only the Puducherry office.
+  '/chennai-branch/': '/contact-us/',
+  '/tiruvannamalai-branch/': '/contact-us/',
+  '/madurai-branch/': '/contact-us/',
+  '/trivandrum-branch/': '/contact-us/',
+  // Duplicate tour (same itinerary) folded into the one kept.
+  '/happening-hong-kong-with-jeju-islands/': '/happening-hong-kong-with-jeju-island/',
 };
 
 /** Old category archives → the destination page. */

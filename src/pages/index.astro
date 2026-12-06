@@ -18,12 +18,12 @@ import themeEducational from '../assets/photos/theme-educational.jpg';
 import themeCruise from '../assets/photos/theme-cruise.png';
 import themeAdventure from '../assets/photos/theme-adventure.jpg';
 import themeHoneymoon from '../assets/photos/theme-honeymoon.jpg';
-import tripCastle from '../assets/photos/trip-group-castle.jpg';
-import tripBoat from '../assets/photos/trip-boat.jpg';
-import tripHoneymoon from '../assets/photos/trip-honeymoon-room.jpg';
+import tripShip from '../assets/photos/trip-ship-deck.webp';
 import tripBeach from '../assets/photos/trip-beach-group.jpg';
-import tripTemple from '../assets/photos/trip-temple-group.jpg';
-import tripRocks from '../assets/photos/trip-rocks.jpg';
+import holidayHouseboat from '../assets/photos/holiday-houseboat.webp';
+import holidayMaldives from '../assets/photos/holiday-maldives.webp';
+import holidaySafari from '../assets/photos/holiday-safari.webp';
+import holidayTaj from '../assets/photos/holiday-taj.webp';
 
 // ---------- Departures board (hero). Every row links to a real destination page. ----------
 // `listing` is the old destination page; `only` narrows a region list to one state.
@@ -72,12 +72,11 @@ const services = [
   { title: 'Transport', line: 'Cabs and vehicle rentals for airport runs, outstation trips and group tours.', icon: 'car', href: '/transport/' },
   { title: 'Visa Services', line: 'Tourist, business and student visas, with document checks before you apply.', icon: 'visa', href: '/visa-services/' },
   { title: 'Air Ticketing', line: 'Domestic and international flights at fares we compare for you.', icon: 'plane', href: '/air-ticketing/' },
-  { title: 'Forex', line: 'Foreign currency and travel cards, sorted before you fly.', icon: 'forex', href: '/forex-trading-services/' },
+  { title: 'Hotel Booking', line: 'Hotels, resorts and homestays in India and abroad, checked before we book.', icon: 'bed', href: '/hotel-booking/' },
   { title: 'Destination Wedding', line: 'Venues, décor, guest travel and stays for weddings away from home.', icon: 'rings', href: '/destination-wedding/' },
 ].map((s, i) => ({ ...s, no: String(i + 1).padStart(2, '0') }));
 
 const moreServices = [
-  { label: 'Hotel Booking', href: '/hotel-booking/' },
   { label: 'Passport Services', href: '/passport-services/' },
   { label: 'Tailor-Made Tours', href: '/taylor-made-tours/' },
   { label: 'Luxury Tours', href: '/luxury-tours/' },
@@ -132,14 +131,14 @@ const why = [
   ['Safe and comfortable travel', 'Your safety and comfort come first.'],
 ].map(([title, line], i) => ({ title, line, no: String(i + 1).padStart(2, '0') }));
 
-// VishvYatra's own trip photographs (from the old site's gallery).
+// Two of VishvYatra's own trip photographs (the only customer photos the client approved) and four destinations.
 const gallery = [
-  { k: 'GROUP TOURS', t: 'Travelling together', img: tripCastle, h: 'h-l', alt: 'A VishvYatra tour group posing outside a historic stone building' },
-  { k: 'ON THE WATER', t: 'Island hopping', img: tripBoat, h: 'h-s', alt: 'Travellers in life jackets on a speedboat ride' },
-  { k: 'HONEYMOONS', t: 'A room made ready', img: tripHoneymoon, h: 'h-m', alt: 'A honeymoon suite decorated with rose petals and balloons' },
+  { k: 'GROUP TOURS', t: 'Travelling together', img: tripShip, h: 'h-l', alt: 'VishvYatra travellers on the deck of a ferry' },
+  { k: 'ON THE WATER', t: 'Kerala backwaters', img: holidayHouseboat, h: 'h-s', alt: 'A houseboat on the Kerala backwaters' },
+  { k: 'HONEYMOONS', t: 'A villa over the water', img: holidayMaldives, h: 'h-m', alt: 'Overwater villas in the Maldives at dusk' },
   { k: 'FAMILY TRIPS', t: 'Beach days', img: tripBeach, h: 'h-m', alt: 'A large family group on a beach' },
-  { k: 'ADVENTURE', t: 'Up on the rocks', img: tripRocks, h: 'h-s', alt: 'Travellers climbing a rocky hilltop' },
-  { k: 'SIGHTSEEING', t: 'Temples & wonders', img: tripTemple, h: 'h-l', alt: 'A VishvYatra group on the steps of an ornate temple' },
+  { k: 'ADVENTURE', t: 'Out on safari', img: holidaySafari, h: 'h-s', alt: 'Grassland of the Masai Mara, Kenya' },
+  { k: 'SIGHTSEEING', t: 'Monuments & wonders', img: holidayTaj, h: 'h-l', alt: 'The Taj Mahal, Agra' },
 ];
 
 // Real reviews from the old site (Google reviews), quoted as written.
@@ -310,7 +309,7 @@ const mapsReviews = 'https://www.google.com/maps/search/?api=1&query=VishvYatra+
           <p class="kicker reveal">Our services</p>
           <h2 class="h2 reveal" id="services-title" style="max-width:640px;--d:60ms">Everything around the trip, sorted.</h2>
         </div>
-        <p class="lede reveal" style="--d:120ms">From a conference for two hundred to a single forex top-up, it goes through the same team.</p>
+        <p class="lede reveal" style="--d:120ms">From a conference for two hundred to a single visa application, it goes through the same team.</p>
       </div>
       <ul class="svc-grid" style="list-style:none;margin:0;padding:0">
         {services.map((s, i) => (

@@ -4,23 +4,25 @@ import PageHero from '../components/PageHero.astro';
 import Enquiry from '../components/Enquiry.astro';
 import { site } from '../data/site';
 import { pics, photo } from '../data/media';
-const all = pics('gallery');
+// The client approved only these two customer photos (Dec 2026); the rest were removed.
+const KEEP = ['gallery-7', 'gallery-8'];
+const all = pics('gallery').filter((g) => KEEP.includes(g.name));
 ---
 <Base title={`Gallery | ${site.name}`} description="Photos from VishvYatra Holidays tours, groups and events." current="profile">
   <PageHero
     title="Gallery"
     kicker="From our trips"
-    lede={`${all.length} photos of our travellers, groups and events, in India and abroad.`}
+    lede="Our travellers on tour, in India and abroad."
     crumbs={[{ label: 'Home', href: '/' }]}
-    image={photo('trip-beach-group')}
-    alt="A VishvYatra group on a beach"
+    image={photo('holiday-houseboat')}
+    alt="A houseboat on the Kerala backwaters"
     band="ON TOUR"
     code="VYH"
     city="Everywhere"
   />
   <section class="section" aria-label="Photos">
     <div class="wrap">
-      <ul class="gwall">
+      <ul class="gwall pair">
         {all.map((g, i) => <li><img src={g.src} width={g.w} height={g.h} alt={`VishvYatra Holidays travellers, photo ${i + 1}`} loading="lazy" decoding="async" /></li>)}
       </ul>
     </div>

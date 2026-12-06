@@ -4,7 +4,7 @@ The new vishvyatraholidays.com, built with Astro as static pages. The look is a 
 the homepage design in `Vishv Yatra Holidays Website-project.zip` (airport theme: departures board,
 boarding passes, luggage tags, passport stamps). The content comes from the current site.
 
-**Status:** the landing page is approved and all other pages are built: 556 pages, plus 107 redirects.
+**Status:** all pages built and updated with the client's answers of December 2026 (see below).
 
 ## Run it
 
@@ -29,10 +29,9 @@ affected.
 | URL | Built from |
 |---|---|
 | `/` | `src/pages/index.astro` |
-| `/<tour-slug>/` (451 tours) | `src/templates/TourPage.astro` + `src/data/tours.json` |
+| `/<tour-slug>/` (450 tours) | `src/templates/TourPage.astro` + `src/data/tours.json` |
 | `/<country>-tour-packages/`, India regions, world regions (69) | `src/templates/ListingPage.astro` + `src/data/listings.json` |
-| Services, side lines, trip themes (21) | `src/templates/ServicePage.astro` + copy in `src/data/services.ts` |
-| Branch pages (4) | `src/templates/BranchPage.astro` + `branchPages` in `src/data/site.ts` |
+| Services and trip themes (16) | `src/templates/ServicePage.astro` + copy in `src/data/services.ts` |
 | About, MD message, services, domestic, international, gallery, contact, reviews, privacy, thank-you, 404 | `src/pages/*.astro` |
 | `/sitemap.xml`, `/robots.txt` | `src/pages/sitemap.xml.ts`, `public/robots.txt` |
 
@@ -54,11 +53,20 @@ Import content only from the interim static clone, never from old server backups
 
 All 799 URLs from the November 2026 audit (`all-urls.csv`) are covered:
 
-- 551 are built at the same address.
-- 107 get a 301, listed in `src/data/redirects.ts`. These cover the study-in-* pages, /eventz/, /holidays/, /tours/, /packages/, /travel-services/, /qr-code/, /videos/, /author/… and the 70 /category/… archives.
+- 541 are built at the same address.
+- 117 get a 301, listed in `src/data/redirects.ts`. These cover the retired services and branches (below), the study-in-* pages, /eventz/, /holidays/, /tours/, /packages/, /travel-services/, /qr-code/, /videos/, /author/… and the 70 /category/… archives.
 - The 141 /testimonial/… pages are caught by a pattern rule.
 
 The build writes `dist/_redirects` (Cloudflare Pages / Netlify syntax) so the host answers with real 301s. Astro also leaves a meta-refresh page at each old address as a fallback.
+
+## Client decisions (December 2026)
+
+- Experience: **16+ years** (the 25-year figure is gone).
+- **Removed services:** Forex, Security Service, Overseas Education, Packers & Movers, Insurance & Investments. Their old URLs 301 to /services/ (Insurance & Investments → /travel-insurance/, the only insurance kept).
+- **One office only:** 311, M.G. Road, Muthialpet, Puducherry 605003, opposite the Peter England showroom. The four branch pages 301 to /contact-us/.
+- **Photos:** only two customer photos are approved: `gallery-7` (ferry deck) and `gallery-8` (beach group). The gallery shows just these. Every other customer photo was replaced with destination photos. `npm run content` brings the old gallery files back into public/img; the gallery page still shows only the two in its KEEP list.
+- **Duplicate tour:** happening-hong-kong-with-jeju-islands is retired (`RETIRED_TOURS` in src/data/catalog.ts) and 301s to happening-hong-kong-with-jeju-island.
+- **About page:** the Leadership section (names and photos) is removed. The Managing Director's Message page is unchanged.
 
 ## Behaviour
 

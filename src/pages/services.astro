@@ -4,15 +4,14 @@ import PageHero from '../components/PageHero.astro';
 import Enquiry from '../components/Enquiry.astro';
 import Icon from '../components/Icon.astro';
 import { site } from '../data/site';
-import { coreServices, sideLines, themes } from '../data/services';
+import { coreServices, themes } from '../data/services';
 import { photo } from '../data/media';
 const groups = [
   { id: 'travel', title: 'Travel and events', kicker: 'Core services', list: coreServices },
   { id: 'themes', title: 'Trip themes', kicker: 'Holidays by kind', list: themes },
-  { id: 'more', title: 'Also from us', kicker: 'Other services', list: sideLines },
 ];
 ---
-<Base title={`Services | ${site.name}`} description="Every VishvYatra Holidays service: MICE and events, trade fairs, destination weddings, transport, visas, passports, flights, hotels, forex, tailor-made and luxury tours, travel insurance." current="services">
+<Base title={`Services | ${site.name}`} description="Every VishvYatra Holidays service: MICE and events, trade fairs, destination weddings, transport, visas, passports, flights, hotels, tailor-made and luxury tours, travel insurance." current="services">
   <PageHero
     title="Everything a trip needs"
     kicker="Services"

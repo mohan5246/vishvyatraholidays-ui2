@@ -6,7 +6,7 @@ export const site = {
   tagline: 'Travel the world with us',
   url: 'https://vishvyatraholidays.com',
   founded: '2020-02-09',
-  experience: '16+', // years, as the old home page states (confirm)
+  experience: '16+', // years, confirmed by the client (Dec 2026)
   phone: { display: '+91 98400 90644', tel: '+919840090644' },
   landline: { display: '0413-2255233', tel: '04132255233' },
   email: 'crs@vishvyatraholidays.com', // public contact address
@@ -24,44 +24,7 @@ export const site = {
     { label: 'Instagram', href: 'https://www.instagram.com/vishvyatra_holidays' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/vishvyatra-holidays-18765320a' },
   ],
-  // Branches shown in contact panels: the two in the old Contact menu (confirm which are active).
-  branches: [
-    {
-      city: 'Chennai',
-      href: '/chennai-branch/',
-      address: 'Prajna’s Amethyst, Flat F4, Plot 7 & 8, Sri Padmavathy Nagar, Manapakkam Main Rd, Kolapakkam, Chennai 600122',
-    },
-    {
-      city: 'Tiruvannamalai',
-      href: '/tiruvannamalai-branch/',
-      address: '5, First Floor, Shanthi Nilayam, Thendral Nagar, Vengikkal, Tiruvannamalai 606604',
-    },
-  ],
 };
-
-// Every branch page the old site had (old URLs kept). `listed` = shown in contact panels.
-export const branchPages = [
-  {
-    slug: 'chennai-branch', city: 'Chennai', listed: true,
-    lines: ['Prajna’s Amethyst, Flat F4, First Floor', 'Plot 7 & 8, Sri Padmavathy Nagar', 'Manapakkam Main Road, Kolapakkam', 'Chennai 600122'],
-    map: 'Prajna%27s+Amethyst+Sri+Padmavathy+Nagar+Manapakkam+Main+Road+Kolapakkam+Chennai+600122',
-  },
-  {
-    slug: 'tiruvannamalai-branch', city: 'Tiruvannamalai', listed: true,
-    lines: ['5, First Floor, Shanthi Nilayam', 'Thendral Nagar, Vengikkal', 'Tiruvannamalai 606604'],
-    map: 'Shanthi+Nilayam+Thendral+Nagar+Vengikkal+Tiruvannamalai+606604',
-  },
-  {
-    slug: 'madurai-branch', city: 'Madurai', listed: false,
-    lines: ['No. 6/7, Muthu Nagar, NH44 (Four Way Track)', 'Near Ram Motors, Nagamalai Puthukottai', 'Madurai 625019'],
-    map: 'Muthu+Nagar+Nagamalai+Puthukottai+Madurai+625019',
-  },
-  {
-    slug: 'trivandrum-branch', city: 'Trivandrum', listed: false,
-    lines: ['Vadakkeveettil Boatclub, Viraly', 'Uchakkada', 'Trivandrum 695506'],
-    map: 'Uchakkada+Trivandrum+695506',
-  },
-];
 
 export type Link = { label: string; href: string };
 
@@ -80,7 +43,6 @@ export const nav = {
     { label: 'Passport Services', href: '/passport-services/' },
     { label: 'Air Ticketing', href: '/air-ticketing/' },
     { label: 'Hotel Booking', href: '/hotel-booking/' },
-    { label: 'Forex', href: '/forex-trading-services/' },
     { label: 'Tailor-Made Tours', href: '/taylor-made-tours/' },
     { label: 'Luxury Tours', href: '/luxury-tours/' },
     { label: 'Travel Insurance', href: '/travel-insurance/' },
@@ -102,7 +64,5 @@ export const nav = {
   ],
   contact: [
     { label: 'Contact Us', href: '/contact-us/' },
-    { label: 'Chennai Branch', href: '/chennai-branch/' },
-    { label: 'Tiruvannamalai Branch', href: '/tiruvannamalai-branch/' },
   ],
 } satisfies Record<string, Link[]>;

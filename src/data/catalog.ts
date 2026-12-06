@@ -29,8 +29,13 @@ export type Listing = {
   children: { slug: string; image: Img | null }[];
 };
 
-export const tours = toursRaw as Tour[];
-export const listings = listingsRaw as Record<string, Listing>;
+// Tours the client asked to drop (duplicates). Their old URLs 301 to the kept tour (src/data/redirects.ts).
+export const RETIRED_TOURS = new Set(['happening-hong-kong-with-jeju-islands']);
+
+export const tours = (toursRaw as Tour[]).filter((t) => !RETIRED_TOURS.has(t.slug));
+export const listings = Object.fromEntries(
+  Object.entries(listingsRaw as Record<string, Listing>).map(([k, l]) => [k, { ...l, tours: l.tours.filter((s) => !RETIRED_TOURS.has(s)) }]),
+) as Record<string, Listing>;
 const bySlug = new Map(tours.map((t) => [t.slug, t]));
 const themesBySlug = new Map((packagesRaw as { slug: string; themes: string[] }[]).map((p) => [p.slug, p.themes]));
 
