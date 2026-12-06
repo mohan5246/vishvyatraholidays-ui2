@@ -126,6 +126,6 @@ const city = home ? placeInfo[home]?.city ?? where : where;
     </section>
   )}
 
-  <Enquiry title={`Plan ${t.title}`} need={domestic ? 'Domestic Tours' : 'International Tours'} topic={t.title} />
+  <Enquiry title={`Plan ${t.title}`} need={domestic ? 'Domestic Tours' : 'International Tours'} topic={t.title} destination={home ? where : undefined} days={t.days} />
   <script type="application/ld+json" set:html={JSON.stringify(ld)} />
 </Base>

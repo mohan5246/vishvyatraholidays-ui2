@@ -1,9 +1,12 @@
 ---
 // The enquiry section: FormSubmit form (emails ceo@) + contact details.
-// Used on every page; `need` preselects a service and `topic` prefills the message.
+// Used on every page; `need` preselects a service, `topic` prefills the message, and `destination`/`days`
+// prefill the tour questions. Each service shows its own questions (src/data/enquiry.ts); the others are
+// hidden and disabled so they are not sent. Without JavaScript the preselected service's questions show.
 import Icon from './Icon.astro';
 import Globe from './Globe.astro';
 import { site } from '../data/site';
+import { groups, defaultMessage, destinationList, visaCountries, type Field } from '../data/enquiry';
 
 export const NEEDS = ['International Tours', 'Domestic Tours', 'Visa Services', 'Passport Issue / Renewal', 'Flight Booking', 'Hotel Booking', 'Cabs / Vehicle Rentals', 'MICE / Events', 'Others'];
 
@@ -13,10 +16,22 @@ interface Props {
   need?: string;
   topic?: string;
   intro?: string;
+  destination?: string;
+  days?: number | null;
 }
-const { title = 'What are you looking for today?', kicker = 'Enquiry now', need = NEEDS[0], topic, intro } = Astro.props;
+const { title = 'What are you looking for today?', kicker = 'Enquiry now', need = NEEDS[0], topic, intro, destination, days } = Astro.props;
 const picked = NEEDS.includes(need) ? need : 'Others';
+const active = groups.find((g) => g.needs.includes(picked))!;
+const msg = active.message ?? defaultMessage;
 const pageLabel = topic ? `${topic} (${Astro.url.pathname})` : Astro.url.pathname;
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const fid = (g: string, f: Field) => `f-${g}-${slug(f.name)}`;
+// Page-specific starting values for the tour questions.
+const preset = (g: string, f: Field) => {
+  if (g === 'tour' && f.name === 'Destination' && destination) return destination;
+  if (g === 'tour' && f.name === 'Number of travel days' && days) return days;
+  return f.value;
+};
 ---
 <section class="section enquire" id="enquire" aria-labelledby="enquire-title">
   <Globe class="enquire-globe" stroke="#8FD3DC" />
@@ -42,13 +57,70 @@ const pageLabel = topic ? `${topic} (${Astro.url.pathname})` : Astro.url.pathnam
             ))}
           </div>
         </fieldset>
+
+        <p class="req-note"><span aria-hidden="true">*</span> Required</p>
         <div class="fields">
-          <div class="field"><label for="f-name">Name</label><input id="f-name" name="Name" type="text" autocomplete="name" placeholder="Full name" required /></div>
-          <div class="field"><label for="f-phone">Phone number</label><input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+91" required /></div>
-          <div class="field full"><label for="f-email">Email <span style="font-weight:400;color:#4A5878">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
-          <div class="field full"><label for="f-msg">Message</label><textarea id="f-msg" name="Message" placeholder="Where, when, how many travelling: whatever you know so far">{topic ? `I'm interested in: ${topic}\n` : ''}</textarea></div>
+          <div class="field"><label for="f-name">Name <span class="req" aria-hidden="true">*</span></label><input id="f-name" name="Name" type="text" autocomplete="name" placeholder="Full name" maxlength="100" required /></div>
+          <div class="field"><label for="f-phone">Mobile number <span class="req" aria-hidden="true">*</span></label><input id="f-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 98400 90644" required /></div>
+          <div class="field full"><label for="f-email">Email <span class="opt">(optional)</span></label><input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" /></div>
         </div>
-        <button type="submit" class="btn-go lg">Get a Quote <Icon name="arrow" size={18} width={2.2} /></button>
+
+        {groups.map((g) => {
+          const on = g === active;
+          return (
+            <fieldset class="enq-group" data-group={g.id} data-needs={JSON.stringify(g.needs)} data-submit={g.submit}
+              data-msg={JSON.stringify(g.message ?? defaultMessage)} data-rules={JSON.stringify(g.rules ?? [])} hidden={!on} disabled={!on}>
+              <legend class="sr-only">Details for {g.needs.join(' or ')}</legend>
+              <p class="group-note">{g.note}</p>
+              <div class="fields">
+                {g.fields.map((f) => {
+                  const id = fid(g.id, f);
+                  const label = <>{f.name}{f.required && <span class="req" aria-hidden="true"> *</span>}{f.help && <span class="opt"> ({f.help.toLowerCase()})</span>}</>;
+                  const cls = `field${f.width ? ` ${f.width}` : ''}`;
+                  const showIf = f.showIf ? JSON.stringify(f.showIf) : undefined;
+                  const v = preset(g.id, f);
+                  if (f.type === 'radio') return (
+                    <fieldset class={`${cls} choice`} data-field={f.name} data-show-if={showIf}>
+                      <legend>{label}</legend>
+                      <div class="chip-row sm">
+                        {f.options!.map((o) => <label class="chip"><input type="radio" name={f.name} value={o} checked={o === v} required={f.required} /><span>{o}</span></label>)}
+                      </div>
+                    </fieldset>
+                  );
+                  if (f.type === 'select') return (
+                    <div class={cls} data-field={f.name} data-show-if={showIf}>
+                      <label for={id}>{label}</label>
+                      <select id={id} name={f.name} required={f.required}>
+                        <option value="">{f.required ? 'Choose…' : 'No preference'}</option>
+                        {f.options!.filter((o) => f.required || o !== 'No preference').map((o) => <option>{o}</option>)}
+                      </select>
+                    </div>
+                  );
+                  return (
+                    <div class={cls} data-field={f.name} data-show-if={showIf}>
+                      <label for={id}>{label}</label>
+                      <div class={f.prefix ? 'ctl pre' : 'ctl'} data-prefix={f.prefix}>
+                        <input id={id} name={f.name} type={f.type} required={f.required} placeholder={f.placeholder} min={f.min} max={f.max}
+                          value={v} list={f.list} data-future={f.future ? '' : undefined} data-label={f.name}
+                          inputmode={f.type === 'number' ? 'numeric' : undefined} step={f.type === 'number' ? 1 : undefined} maxlength={f.type === 'text' ? 150 : undefined} />
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </fieldset>
+          );
+        })}
+
+        <div class="field full">
+          <label for="f-msg"><span data-msg-label>{msg.label}</span><span class="req" aria-hidden="true" data-msg-req hidden={!msg.required}> *</span><span class="opt" data-msg-opt hidden={msg.required}> (optional)</span></label>
+          <textarea id="f-msg" name="Message" maxlength="3000" placeholder={msg.placeholder} required={msg.required}>{topic ? `I'm interested in: ${topic}\n` : ''}</textarea>
+        </div>
+
+        <datalist id="destinations">{destinationList.map((d) => <option value={d} />)}</datalist>
+        <datalist id="visa-countries">{visaCountries.map((d) => <option value={d} />)}</datalist>
+
+        <button type="submit" class="btn-go lg"><span data-submit-label>{active.submit}</span> <Icon name="arrow" size={18} width={2.2} /></button>
         <p class="form-status" role="status" aria-live="polite" data-status></p>
         <p class="form-note">We reply by phone or WhatsApp, usually the same day. Your details are used only to answer this enquiry. <a href="/privacy-policy/">Privacy</a></p>
       </form>
